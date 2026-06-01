@@ -8,11 +8,11 @@ interface FooterProps {
 
 const COPY = {
   es: {
-    copyright: "AFN Studio. Todos los derechos reservados.",
+    copyright: "AFN Studio. Madrid, operando internacionalmente.",
     backToTop: "Volver arriba",
   },
   en: {
-    copyright: "AFN Studio. All rights reserved.",
+    copyright: "AFN Studio. Madrid, operating internationally.",
     backToTop: "Back to top",
   },
 };

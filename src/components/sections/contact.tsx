@@ -9,10 +9,11 @@ interface ContactSectionProps {
 const COPY = {
   es: {
     label: "Contacto",
-    title: "Construyamos algo juntos.",
-    subtitle: "Si tienes un proyecto que merece atención, escríbenos.",
+    title: "¿Tienes un proyecto que se resiste?",
+    subtitle: "Llámanos o escríbenos. Respondemos por teléfono y email. La primera conversación es para entender qué necesitas, sin compromiso y sin presión.",
     email: "hola@afn.studio",
-    cta: "Enviar email →",
+    cta: "Escríbenos →",
+    phone: "Llámanos",
     socials: [
       { label: "Instagram", href: "#" },
       { label: "LinkedIn", href: "#" },
@@ -21,10 +22,11 @@ const COPY = {
   },
   en: {
     label: "Contact",
-    title: "Let's build something together.",
-    subtitle: "If you have a project worth attention, write to us.",
+    title: "Got a project that won't behave?",
+    subtitle: "Call us or write to us. We respond by phone and email. The first conversation is to understand what you need, no commitment and no pressure.",
     email: "hello@afn.studio",
-    cta: "Send email →",
+    cta: "Write to us →",
+    phone: "Call us",
     socials: [
       { label: "Instagram", href: "#" },
       { label: "LinkedIn", href: "#" },
@@ -65,14 +67,16 @@ export function ContactSection({ locale }: ContactSectionProps) {
             {t.subtitle}
           </p>
 
-          <m.a
-            href={`mailto:${t.email}`}
-            className="group mt-10 inline-flex items-center gap-4 border-b-2 border-[var(--foreground)] pb-2 font-heading text-xl font-black uppercase tracking-[0.1em] text-[var(--foreground)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
-            whileHover={{ y: -2 }}
-            transition={{ duration: 0.2 }}
-          >
-            {t.cta}
-          </m.a>
+          <div className="mt-10 flex flex-wrap items-center gap-6">
+            <m.a
+              href={`mailto:${t.email}`}
+              className="group inline-flex items-center gap-4 border-b-2 border-[var(--foreground)] pb-2 font-heading text-xl font-black uppercase tracking-[0.1em] text-[var(--foreground)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
+              whileHover={{ y: -2 }}
+              transition={{ duration: 0.2 }}
+            >
+              {t.cta}
+            </m.a>
+          </div>
 
           <div className="mt-16 flex flex-wrap items-center gap-6">
             {t.socials.map((social) => (

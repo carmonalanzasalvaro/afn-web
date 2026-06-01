@@ -10,59 +10,61 @@ interface WorkSectionProps {
 const COPY = {
   es: {
     label: "Trabajo",
-    title: "Proyectos seleccionados",
+    title: "Proyectos reales",
+    subtitle: "Esto es lo que hemos construido para clientes que siguen trabajando con nosotros.",
     projects: [
       {
         title: "AeroTF",
-        category: "Web Corporativa · Industrial",
+        category: "Distribuidor aeroespacial",
         year: "2024",
-        description: "Diseño y desarrollo web para especialistas en componentes aeronáuticos. Identidad visual técnica y precisa.",
+        description: "Web corporativa para distribuidor de piezas y tornillería aeroespacial. Gestión de miles de referencias de inventario.",
         image: "/images/screenshots/aerotf-home.png",
       },
       {
         title: "TrialWorld",
-        category: "E-commerce · Motos Trial",
+        category: "Ecommerce · PrestaShop",
         year: "2023",
-        description: "Tienda online especializada en motos, recambios y equipamiento de trial. Catálogo de miles de productos.",
+        description: "Tienda online de motos trial con catálogo masivo. Módulos custom, conexión directa a BBDD y dashboard de rentabilidad.",
         image: "/images/screenshots/trialworld-hero.png",
       },
       {
-        title: "SaaS Platform",
-        category: "SaaS · Dashboard",
+        title: "SaaS Interno",
+        category: "Dashboard · Métricas",
         year: "2025",
-        description: "Plataforma de gestión con interfaz compleja simplificada. Diseño de sistema y componentes reutilizables.",
+        description: "Panel de control privado para gestión de rentabilidad, inventario y KPIs en tiempo real.",
         image: "/images/screenshots/aerotf-home.png",
       },
     ],
-    cta: "Ver todos los proyectos",
+    cta: "¿Tienes un proyecto parecido? Hablemos",
   },
   en: {
     label: "Work",
-    title: "Selected projects",
+    title: "Real projects",
+    subtitle: "This is what we've built for clients who continue working with us.",
     projects: [
       {
         title: "AeroTF",
-        category: "Corporate · Industrial",
+        category: "Aerospace distributor",
         year: "2024",
-        description: "Web design and development for aeronautical components specialists. Technical and precise visual identity.",
+        description: "Corporate website for aerospace parts and fasteners distributor. Management of thousands of inventory references.",
         image: "/images/screenshots/aerotf-home.png",
       },
       {
         title: "TrialWorld",
-        category: "E-commerce · Trial Motorcycles",
+        category: "Ecommerce · PrestaShop",
         year: "2023",
-        description: "Online store specialized in trial motorcycles, spare parts and equipment. Catalog of thousands of products.",
+        description: "Online trial motorcycle store with massive catalog. Custom modules, direct DB connection and profitability dashboard.",
         image: "/images/screenshots/trialworld-hero.png",
       },
       {
-        title: "SaaS Platform",
-        category: "SaaS · Dashboard",
+        title: "Internal SaaS",
+        category: "Dashboard · Metrics",
         year: "2025",
-        description: "Management platform with simplified complex interface. Design system and reusable components.",
+        description: "Private control panel for profitability, inventory and real-time KPI management.",
         image: "/images/screenshots/aerotf-home.png",
       },
     ],
-    cta: "View all projects",
+    cta: "Have a similar project? Let's talk",
   },
 };
 
@@ -85,6 +87,9 @@ export function WorkSection({ locale }: WorkSectionProps) {
           <h2 className="font-heading text-[clamp(2rem,5vw,4rem)] font-black uppercase tracking-[-0.04em] text-white">
             {t.title}
           </h2>
+          <p className="mt-4 max-w-xl text-lg leading-relaxed text-white/60">
+            {t.subtitle}
+          </p>
         </m.div>
 
         <div className="grid gap-6 md:grid-cols-3 mb-12">
@@ -136,7 +141,7 @@ export function WorkSection({ locale }: WorkSectionProps) {
 
         <div className="text-center">
           <a
-            href="#"
+            href="#contact"
             className="inline-flex items-center gap-2 font-mono text-xs font-black uppercase tracking-[0.2em] text-white/60 transition-all hover:gap-4 hover:text-[var(--accent)]"
           >
             {t.cta}

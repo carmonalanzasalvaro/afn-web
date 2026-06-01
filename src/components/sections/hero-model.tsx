@@ -7,7 +7,7 @@ import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 
 const MODEL_PATH = "/generated/brand/afn-logo-3d-metal.gltf";
-const MODEL_OFFSET_X = 0.35;
+const MODEL_OFFSET_X = 0.8;
 const AFN_LIME = 0xafd60d;
 const AFN_LIME_SOFT = 0xe7f6a3;
 const AFN_DARK = 0x111111;

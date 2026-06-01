@@ -12,20 +12,18 @@ interface HeroSectionProps {
 
 const COPY = {
   es: {
-    kicker: "Estudio Web",
-    line1: "Diseñamos",
-    line2: "la web",
-    line3: "que importa",
-    subtitle: "Dirección creativa, desarrollo front-end y sistemas de diseño para marcas que necesitan una presencia digital con criterio.",
-    cta: "Ver trabajo",
+    kicker: "AFN · Madrid",
+    line1: "Arquitectura y desarrollo",
+    line2: "a medida",
+    subtitle: "Somos seis en Madrid. Dos programadores, tres comerciales y una diseñadora. Cada proyecto empieza desde cero, con tu equipo dedicado: SaaS, dashboards, ERPs, PrestaShop, ciberseguridad y lo que necesites.",
+    cta: "Cuéntanos tu proyecto",
   },
   en: {
-    kicker: "Web Studio",
-    line1: "We design",
-    line2: "the web",
-    line3: "that matters",
-    subtitle: "Creative direction, front-end development and design systems for brands that need a digital presence with criteria.",
-    cta: "View work",
+    kicker: "AFN · Madrid",
+    line1: "Architecture and development",
+    line2: "custom",
+    subtitle: "We are six in Madrid. Two developers, three business developers and one designer. Every project starts from scratch, with your dedicated team: SaaS, dashboards, ERPs, PrestaShop, cybersecurity and whatever you need.",
+    cta: "Tell us your project",
   },
 };
 
@@ -58,7 +56,7 @@ export function HeroSection({ locale }: HeroSectionProps) {
       </m.div>
 
       <div className="relative mx-auto flex min-h-screen max-w-(--container-max) items-center px-(--container-padding) pt-20">
-        <div className="grid w-full items-center gap-12 lg:grid-cols-2 lg:gap-16">
+        <div className="grid w-full items-center gap-12 lg:grid-cols-[1fr_1.2fr] lg:gap-8">
           <div className="max-w-2xl">
             <m.div
               className="mb-10 flex items-center gap-4"
@@ -80,16 +78,15 @@ export function HeroSection({ locale }: HeroSectionProps) {
               </p>
             </m.div>
 
-            <h1 className="font-heading text-[clamp(3.5rem,10vw,8rem)] font-black uppercase leading-[0.85] tracking-[-0.06em] text-[var(--foreground)]">
+            <h1 className="font-heading text-[clamp(3rem,8vw,7rem)] font-black uppercase leading-[0.9] tracking-[-0.05em] text-[var(--foreground)]">
               {[
                 { text: t.line1, delay: 0.1 },
-                { text: t.line2, delay: 0.22 },
-                { text: t.line3, delay: 0.34, accent: true },
+                { text: t.line2, delay: 0.22, accent: true },
               ].map(({ text, delay, accent }) => (
                 <m.span
                   key={text}
                   className={`block ${accent ? "text-[var(--accent)]" : ""}`}
-                  initial={{ opacity: 0, y: 80, rotateX: 15 }}
+                  initial={{ opacity: 0, y: 60, rotateX: 10 }}
                   animate={{ opacity: 1, y: 0, rotateX: 0 }}
                   transition={{ duration: 0.9, delay, ease: [0.22, 1, 0.36, 1] }}
                 >
@@ -108,7 +105,7 @@ export function HeroSection({ locale }: HeroSectionProps) {
             </m.p>
 
             <m.a
-              href="#work"
+              href="#contact"
               className="group mt-12 inline-flex items-center gap-3 font-mono text-sm font-black uppercase tracking-[0.2em] text-[var(--foreground)] transition-colors hover:text-[var(--accent)]"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -120,7 +117,7 @@ export function HeroSection({ locale }: HeroSectionProps) {
           </div>
 
           <m.div
-            className="relative hidden h-[55vh] lg:block"
+            className="relative hidden h-[55vh] overflow-visible lg:block"
             style={{ y: modelY }}
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}

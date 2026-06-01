@@ -11,10 +11,10 @@ interface PhotographySectionProps {
 const COPY = {
   es: {
     label: "Fotografía",
-    title: "Assets fotografiados por nosotros",
-    subtitle: "No usamos bancos de imágenes. Fotografiamos los productos de nuestros clientes para que su web tenga una identidad visual única y coherente.",
+    title: "Fotos de producto propias",
+    subtitle: "Si tu catálogo visual es pobre, antiguo o simplemente no existe, nuestro fotógrafo se encarga. Fotos adaptadas al estilo de tu web, de altísima calidad. Sin bancos de imágenes genéricos.",
     images: [
-      { src: "/images/photography/FullSizeRender.jpeg", alt: "Sesión de fotografía de producto", span: "col-span-2 row-span-2" },
+      { src: "/images/photography/FullSizeRender.jpeg", alt: "Sesión de producto en estudio", span: "col-span-2 row-span-2" },
       { src: "/images/photography/FullSizeRender (1).jpeg", alt: "Fotografía industrial", span: "col-span-1 row-span-1" },
       { src: "/images/photography/FullSizeRender (2).jpeg", alt: "Setup de iluminación", span: "col-span-1 row-span-1" },
       { src: "/images/photography/FullSizeRender (3).jpeg", alt: "Detalle de producto", span: "col-span-1 row-span-2" },
@@ -23,8 +23,8 @@ const COPY = {
   },
   en: {
     label: "Photography",
-    title: "Assets photographed by us",
-    subtitle: "We don't use stock photos. We photograph our clients' products so their website has a unique and coherent visual identity.",
+    title: "Own product photography",
+    subtitle: "If your visual catalog is poor, outdated or simply doesn't exist, our photographer takes care of it. Photos adapted to your web style, highest quality. No generic stock images.",
     images: [
       { src: "/images/photography/FullSizeRender.jpeg", alt: "Product photography session", span: "col-span-2 row-span-2" },
       { src: "/images/photography/FullSizeRender (1).jpeg", alt: "Industrial photography", span: "col-span-1 row-span-1" },

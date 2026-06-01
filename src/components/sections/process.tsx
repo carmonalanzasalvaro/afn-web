@@ -10,22 +10,24 @@ interface ProcessSectionProps {
 const COPY = {
   es: {
     label: "Proceso",
-    title: "Cómo trabajamos",
+    title: "Cómo trabajamos de verdad",
+    subtitle: "No tenemos un proceso rígido. Dependemos de lo que tengas y de lo que necesites.",
     steps: [
-      { num: "01", title: "Descubrimiento", desc: "Entendemos el negocio, la audiencia y los objetivos." },
-      { num: "02", title: "Arquitectura", desc: "Estructuramos información y flujos de usuario." },
-      { num: "03", title: "Craft", desc: "Diseñamos y desarrollamos con precisión." },
-      { num: "04", title: "Lanzamiento", desc: "Desplegamos, medimos y optimizamos." },
+      { num: "01", title: "Auditoría", desc: "Primero miramos lo que tienes. Si ya hay web, buscamos vulnerabilidades, cuellos de botella y lo que se cae. Si no hay nada, empezamos de cero." },
+      { num: "02", title: "Equipo a tu disposición", desc: "No te vendemos un paquete. Te asignamos programadores, diseñadora y comerciales que trabajan como si fueran de tu empresa." },
+      { num: "03", title: "Iteraciones sin límite", desc: "Acordamos un MVP y nos ponemos manos a la obra. Las revisiones son ilimitadas porque el proyecto no termina hasta que tú digas que termina." },
+      { num: "04", title: "Lanzamiento + mantenimiento", desc: "Desplegamos cuando estás contento. Luego ofrecemos mantenimiento con coste aparte, porque una web viva necesita cuidados." },
     ],
   },
   en: {
     label: "Process",
-    title: "How we work",
+    title: "How we really work",
+    subtitle: "We don't have a rigid process. It depends on what you have and what you need.",
     steps: [
-      { num: "01", title: "Discovery", desc: "We understand the business, audience and objectives." },
-      { num: "02", title: "Architecture", desc: "We structure information and user flows." },
-      { num: "03", title: "Craft", desc: "We design and develop with precision." },
-      { num: "04", title: "Launch", desc: "We deploy, measure and optimize." },
+      { num: "01", title: "Audit", desc: "First we look at what you have. If there's already a website, we look for vulnerabilities, bottlenecks and what's broken. If there's nothing, we start from scratch." },
+      { num: "02", title: "Team at your disposal", desc: "We don't sell you a package. We assign developers, designers and business developers who work as if they were from your company." },
+      { num: "03", title: "Unlimited iterations", desc: "We agree on an MVP and get to work. Revisions are unlimited because the project doesn't end until you say it ends." },
+      { num: "04", title: "Launch + maintenance", desc: "We deploy when you're happy. Then we offer maintenance at an extra cost, because a live website needs care." },
     ],
   },
 };
@@ -57,6 +59,9 @@ export function ProcessSection({ locale }: ProcessSectionProps) {
           <h2 className="font-heading text-[clamp(2rem,5vw,4rem)] font-black uppercase tracking-[-0.04em] text-[var(--foreground)]">
             {t.title}
           </h2>
+          <p className="mt-4 max-w-xl text-lg leading-relaxed text-[color-mix(in_oklch,var(--foreground)_60%,transparent)]">
+            {t.subtitle}
+          </p>
         </m.div>
 
         <div className="relative">

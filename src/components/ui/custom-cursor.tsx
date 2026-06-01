@@ -10,7 +10,7 @@ export function CustomCursor() {
   const cursorX = useMotionValue(-100);
   const cursorY = useMotionValue(-100);
 
-  const springConfig = { damping: 25, stiffness: 400 };
+  const springConfig = { damping: 20, stiffness: 300 };
   const cursorXSpring = useSpring(cursorX, springConfig);
   const cursorYSpring = useSpring(cursorY, springConfig);
 
@@ -43,8 +43,6 @@ export function CustomCursor() {
     };
   }, [cursorX, cursorY, isVisible]);
 
-  if (typeof window === "undefined") return null;
-
   return (
     <>
       <motion.div
@@ -57,13 +55,13 @@ export function CustomCursor() {
         }}
       >
         <motion.div
-          className="rounded-full bg-white"
+          className="rounded-full border-2 border-white bg-white"
           animate={{
-            width: isHovering ? 48 : 12,
-            height: isHovering ? 48 : 12,
+            width: isHovering ? 56 : 16,
+            height: isHovering ? 56 : 16,
             opacity: isVisible ? 1 : 0,
           }}
-          transition={{ duration: 0.2, ease: "easeOut" }}
+          transition={{ duration: 0.15, ease: "easeOut" }}
         />
       </motion.div>
 

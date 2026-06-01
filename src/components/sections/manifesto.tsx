@@ -10,13 +10,13 @@ interface ManifestoSectionProps {
 const COPY = {
   es: {
     label: "Manifiesto",
-    text: "No construimos páginas. Construimos sistemas que atraen, retienen y convierten. Cada decisión visual tiene un propósito comercial. Cada interacción, una oportunidad.",
-    highlight: "La claridad es el diseño.",
+    text: "Te prestamos un equipo de seis personas que trabaja para ti. Arquitectos, forjadores y una red que conecta tu negocio con la tecnología que necesita. Proyectos diseñados desde cero, con procesos claros y todas las revisiones que hagan falta.",
+    highlight: "Tu proyecto, nuestro equipo.",
   },
   en: {
     label: "Manifesto",
-    text: "We do not build pages. We build systems that attract, retain and convert. Every visual decision has a commercial purpose. Every interaction, an opportunity.",
-    highlight: "Clarity is design.",
+    text: "We lend you a team of six people working for you. Architects, forgers and a network that connects your business with the technology it needs. Projects designed from scratch, with clear processes and all the revisions you need.",
+    highlight: "Your project, our team.",
   },
 };
 
