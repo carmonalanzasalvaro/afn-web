@@ -1,0 +1,17 @@
+Trabaja SOLO en /tmp/opencode/afn-opendesign-sandbox. No uses subagentes, no background, no todowrite. Tarea pequeña.
+
+Contexto: Open Design ya escribió diagnosis-and-direction.md y rediseñó hero-timeline.tsx con una portada editorial negra, workstation log y roster tape. Ahora completa SOLO la sección services.
+
+Objetivo:
+Reemplaza src/components/sections/services.tsx por una sección premium/editorial “mesa AFN” que deje de ser 4 cards repetidas. Debe mostrar developers, fotografía, ciberseguridad y diseño como una unidad integrada.
+
+Requisitos:
+- Mantén locale es/en.
+- No añadas dependencias.
+- Usa motion/react si ya estaba en el archivo, pero no framer-motion.
+- No inventes métricas/testimonios/clientes.
+- Conserva id="equipo" si existe o añádelo para los links del hero.
+- Estética black/white/gray + acento #AFD60D intencional.
+- Debe tener una composición propia: split editorial con una columna de tesis y una estación/dashboard visual, no un grid de cards iguales.
+- Al terminar, escribe una nota breve en .sisyphus/evidence/open-design-comparison/result.md actualizando que services fue tocado.
+- No ejecutes build todavía.

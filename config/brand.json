@@ -1,0 +1,42 @@
+{
+  "$schema": "./schemas/brand.schema.json",
+  "name": "AFN",
+  "tagline": "Tu equipo web, sin montar equipo",
+  "description": "AFN crea landings dinámicas, animadas y rompemoldes para empresas que quieren una web a medida sin gestionar un equipo técnico propio.",
+  "vibe": [
+    "creativo",
+    "experimental",
+    "bold",
+    "profesional",
+    "moderno",
+    "amigable"
+  ],
+  "inspirationHints": [
+    "contraste lima #AFD60D sobre blancos, negros y grises con estética digital rompemoldes",
+    "landing densa en interacción y animación, no en exceso de copy",
+    "sensación de equipo extendido: developers, fotografía, ciberseguridad y diseño disponibles bajo una contratación simple",
+    "proceso visual que reduzca el miedo a no saber cómo quedará mediante preview, auditoría y reconstrucción si hace falta",
+    "referencia dominiozero.es por su energía visual y enfoque no convencional"
+  ],
+  "colors": {
+    "primary": "#111111",
+    "secondary": "#E7F6A3",
+    "accent": "#AFD60D",
+    "background": "#F7F7F2",
+    "foreground": "#111111"
+  },
+  "fonts": {
+    "heading": "Funnel Display",
+    "body": "Inter"
+  },
+  "designDials": {
+    "variance": 8,
+    "motion": 7,
+    "density": 7
+  },
+  "contact": {
+    "mode": "webhook",
+    "endpoint": "PENDIENTE_WEBHOOK"
+  },
+  "social": {}
+}

@@ -1,0 +1,22 @@
+2026-05-26 HeroTimelineSection resolves process copy from PROCESS_COPY[locale] and reuses the same strings in the desktop intro, pinned phase cards, and static fallback, so copy edits here affect every live proceso rendering without touching layout logic.
+2026-05-26 Task 2 established the active-phase contract in HeroTimelineSection: five TIMELINE_PHASE_WINDOWS map the existing cinematic scroll windows to phase indexes/scroll targets, desktop buttons derive active state from displayedCinematicProgress, and static/reduced-motion chips update local state directly with aria-current="step".
+2026-05-26 Task 2 fix: desktop phase controls must not be gated by isDesktopCinematic React state because the timeline wrapper is already CSS-gated by min-[1260px]/motion-reduce. PinnedTimelineShell now mounts in the desktop layer unconditionally, while click behavior uses live matchMedia to decide whether to scroll or update local static state.
+2026-05-26 Task 2 reduced-motion fix: StaticProcessAnchor must also mount independently of React reduced-motion/desktop state. Its Tailwind visibility classes already express the viewport and motion contract, and handlePhaseSelect now reads live matchMedia for reduced motion before deciding whether to scroll or update state directly.
+2026-05-26 Task 3: PinnedTimelineShell can keep the five desktop phase buttons mapped from copy.phases while rendering a single active detail article from activePhaseIndex. A right-column card plus a horizontal connector from TIMELINE_PHASE_MARKER_TOPS makes the active marker/card relationship clear without reworking HeroTimelineSection state ownership.
+2026-05-26 Task 4: StaticProcessAnchor can reuse HeroTimelineSection activePhaseIndex/onPhaseSelect directly for fallback chips; non-cinematic clicks update local active state through the existing live matchMedia contract, so no separate mobile state is needed.
+2026-05-26 Task 4 QA: when validating the responsive fallback on localhost:3000, verify both the server process and browser cache. A stale cached client chunk can show old stacked articles even after source and .next include the single-card data-task4-active-card marker.
+
+2026-05-26 Task 5 final QA: no extra source tuning was needed after the viewport sweep. Desktop 1440x900, 1536x864, 1920x1080, and 1440x700 all kept one primary active card with a visible connector to the active marker; tablet/mobile kept five reachable chips and one active card. Evidence: .sisyphus/evidence/task-5-viewport-sweep.json and .sisyphus/evidence/task-5-reduced-motion.json.
+- 2026-05-26: For Proceso AFN scope reviews, passing UI evidence is not enough; compare the final diff against the plan's explicit non-target boundaries, especially hero copy and adjacent sections in shared files.
+- 2026-05-26: A scope-fidelity rejection can legitimately flip to approval after a narrow post-fix revert; re-audit the current file state directly instead of inheriting earlier review conclusions.
+
+- Final-wave scope fix: restored only the hero copy block in src/components/sections/hero-timeline.tsx while leaving the Proceso AFN timeline structure, copy, and anchor behavior intact.
+- 2026-05-26 10:03:11Z: Installed external OpenCode skills `design-taste-frontend` and `redesign-existing-projects` from `Leonxlnx/taste-skill`, plus `impeccable` from `pbakaus/impeccable`, into `.opencode/skills/` using the verified upstream mappings.
+
+- 2026-05-26: For the final Section 2 rebuild, production browser evidence on a clean port is safer than localhost:3000 because stale dev servers can keep serving old bundles. Fresh evidence was captured under `.sisyphus/evidence/section-2-refactor-20260526/` after `bun run build` passed.
+
+- 2026-05-26 F4 scope-fidelity: when intermediate QA evidence and live source diverge, the current file state plus latest user override should outrank stale screenshots or old copy snapshots, as long as the rebuild still preserves the agreed motion DNA and scope boundaries.
+
+- 2026-05-26 F3 manual QA: use both DOM geometry and visual screenshot inspection for the Proceso headline/control gate. Metrics can pass overflow/control/card contracts while a large desktop width such as 1920x1080 still visually collides.
+
+- 2026-05-26 F3 rerun manual QA: final repair passed when checked with both DOM geometry and screenshot inspection; especially 1536x864 and 1920x1080 now report `firstControlIntroOverlap: false` and show visible separation.

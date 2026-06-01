@@ -1,0 +1,32 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "features": "Características",
+    "pricing": "Precios",
+    "team": "Equipo",
+    "contact": "Contacto"
+  },
+  "buttons": {
+    "getStarted": "Comenzar",
+    "learnMore": "Saber más",
+    "contactUs": "Contáctanos",
+    "viewWork": "Ver trabajo",
+    "sendMessage": "Enviar mensaje"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Ha ocurrido un error",
+    "required": "Requerido",
+    "optional": "Opcional",
+    "close": "Cerrar",
+    "open": "Abrir",
+    "readMore": "Leer más",
+    "seeLess": "Ver menos"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados",
+    "privacy": "Política de privacidad",
+    "terms": "Términos de uso",
+    "madeWith": "Hecho con"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "pricing": "Pricing",
+    "team": "Team",
+    "contact": "Contact"
+  },
+  "buttons": {
+    "getStarted": "Get Started",
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us",
+    "viewWork": "View Work",
+    "sendMessage": "Send Message"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "required": "Required",
+    "optional": "Optional",
+    "close": "Close",
+    "open": "Open",
+    "readMore": "Read more",
+    "seeLess": "See less"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "madeWith": "Made with"
+  }
+}

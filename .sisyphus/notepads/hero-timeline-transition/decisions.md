@@ -1,0 +1,9 @@
+
+- Moved `ProcessSection` directly after `HeroSection` in `src/app/[locale]/page.tsx` to make the transition the first scroll step.
+- Simplified hero navigation to four live anchors only: `ideas -> #proceso`, `proyectos -> #preview`, `equipo -> #equipo`, `contacto -> #contact`.
+- Rebuilt `#proceso` as a pinned `md+` scroll scene (`360vh` wrapper + sticky `100svh` viewport) and left mobile/reduced-motion on a static readable timeline fallback so Task 3 delivers the deterministic desktop/tablet choreography without pre-empting Task 4 refinement.
+- Kept all three phase headings and bodies mounted in the DOM at all times; reveal is handled only through `opacity`, `scale`, `translate`, and the green overlay `clipPath`.
+- Replaced the old plain fallback inside `src/components/sections/process.tsx` with a shared narrative timeline: green intro panel, origin dot bridge, white vertical route, and the same three phase cards so mobile and reduced-motion still echo the hero-to-timeline story.
+- Kept the `md+` pinned `360vh` cinematic implementation intact and limited Task 4 fixes to mobile choreography, reliable reduced-motion branching, headline/card containment, and section-level `overflow-x-clip` protection.
+- For the final F1/F3 repair, kept the existing visual choreography but changed the source of truth to Motion values end-to-end: `useReducedMotion()` remains in the flow, while local `matchMedia` state is retained only to keep reduced-motion switching deterministic after mount.
+- For anchor readability, chose the smallest scope fix that does not disturb hero-to-process browsing: `#proceso` keeps its section ID and gains a token-based scroll margin, while the desktop branch applies only a light anchor-entry progress floor instead of jumping directly into a later timeline phase.

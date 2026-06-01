@@ -1,0 +1,132 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["name", "tagline", "colors", "fonts", "contact"],
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "vibe": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "inspirationHints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Optional textual hints about visual vibe and references the AI should consider when generating",
+      "maxItems": 20
+    },
+    "colors": {
+      "type": "object",
+      "required": ["primary", "secondary", "accent", "background", "foreground"],
+      "properties": {
+        "primary": {
+          "type": "string"
+        },
+        "secondary": {
+          "type": "string"
+        },
+        "accent": {
+          "type": "string"
+        },
+        "background": {
+          "type": "string"
+        },
+        "foreground": {
+          "type": "string"
+        }
+      }
+    },
+    "fonts": {
+      "type": "object",
+      "required": ["heading", "body"],
+      "properties": {
+        "heading": {
+          "type": "string"
+        },
+        "body": {
+          "type": "string"
+        }
+      }
+    },
+    "contact": {
+      "type": "object",
+      "required": ["mode", "endpoint"],
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": ["email", "webhook"]
+        },
+        "endpoint": {
+          "type": "string"
+        }
+      }
+    },
+    "social": {
+      "type": "object",
+      "properties": {
+        "twitter": {
+          "type": "string"
+        },
+        "linkedin": {
+          "type": "string"
+        },
+        "github": {
+          "type": "string"
+        },
+        "instagram": {
+          "type": "string"
+        }
+      }
+    },
+    "designDials": {
+      "type": "object",
+      "description": "Creative control dials (1-10) that govern the landing page's visual personality. Generated during onboarding based on brand vibe and client preferences.",
+      "properties": {
+        "variance": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Layout experimentalism. 1-3: clean/centered/editorial. 4-6: balanced/modern. 7-10: asymmetric/experimental/bento."
+        },
+        "motion": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Animation intensity. 1-3: hover-only/subtle. 4-6: viewport reveals/parallax. 7-10: scroll-triggered/magnetic/physics-based."
+        },
+        "density": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Content per viewport. 1-3: spacious/luxury/one-idea-per-screen. 4-6: balanced. 7-10: dense/data-rich/dashboard-like."
+        }
+      }
+    },
+    "logos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "src"],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "src": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

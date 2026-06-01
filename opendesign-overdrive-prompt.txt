@@ -1,0 +1,41 @@
+Actúa como director creativo senior y frontend designer de alto nivel para AFN.
+
+IMPORTANTE: trabajas en una COPIA AISLADA del proyecto, no en producción. No toques rutas fuera de /tmp/opencode/afn-opendesign-sandbox.
+
+Objetivo:
+Transforma la web actual en una experiencia visual más cuidada, premium, memorable y con personalidad. No quiero una plantilla SaaS genérica: quiero una propuesta valiente, editorial, sofisticada y técnicamente bien rematada.
+
+Antes de tocar código:
+1. Lee AGENTS.md, DESIGN.md, config/brand.json, src/app/[locale]/page.tsx, messages/es.json, messages/en.json y todas las secciones en src/components/sections/.
+2. Escribe un diagnóstico breve en .sisyphus/evidence/open-design-comparison/diagnosis-and-direction.md: estructura, secciones, copy, jerarquía, componentes, color, espaciado, responsive y sensación general.
+3. Detecta qué parece inacabado, genérico, débil o hecho por IA.
+4. Propón una dirección visual concreta: estilo, tono, composición, colores, tipografía, ritmo espacial, microinteracciones y experiencia.
+
+Dirección creativa:
+- AFN vende “Tu equipo web, sin montar equipo”: developers, fotografía, ciberseguridad y diseño bajo una contratación sencilla.
+- Debe reducir el miedo a no saber cómo quedará la web: auditoría, previews, iteración y capacidad de reconstrucción.
+- Mantén la lima #AFD60D como acento eléctrico con intención sobre negro/blanco/grises.
+- Crea una identidad clara, no cards repetidas ni iconos random.
+- Cada sección debe tener composición propia y razón narrativa.
+- Mejora especialmente hero, navegación/top framing, CTAs, secciones intermedias, prueba social, FAQ y cierre final.
+- Usa animaciones sutiles e intencionales; respeta reduced motion.
+
+Restricciones:
+- No elimines contenido importante sin reemplazarlo por algo mejor.
+- No inventes métricas, testimonios ni clientes.
+- No uses lorem ipsum.
+- No añadas dependencias.
+- No uses framer-motion; el proyecto usa motion.
+- No rompas locale routing ni build.
+- No edites .opencode compartido.
+
+Implementación esperada:
+1. Implementa mejoras completas en el código existente del sandbox.
+2. Prioriza src/components/sections/*.tsx y estilos existentes.
+3. Mantén accesibilidad básica: headings semánticos, contraste, focus, hover states.
+4. Revisa responsive móvil/tablet/desktop.
+5. Ejecuta pnpm install si falta node_modules, luego pnpm lint, pnpm test y pnpm build si es viable.
+6. Guarda un resumen final en .sisyphus/evidence/open-design-comparison/result.md con cambios, archivos tocados y checks.
+
+Nivel esperado:
+No te conformes con “mejorar un poco”. Haz una intervención ambiciosa pero coherente, lista para enseñar a clientes/inversores/usuarios reales.

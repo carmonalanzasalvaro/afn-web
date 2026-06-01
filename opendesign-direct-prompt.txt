@@ -1,0 +1,18 @@
+Trabaja SOLO en /tmp/opencode/afn-opendesign-sandbox. No uses subagentes, no lances tareas background y no esperes notificaciones externas. Hazlo tú directamente con lectura, edición y comandos locales.
+
+Objetivo de comparación Open Design:
+Genera una intervención real y visible sobre la copia sandbox de AFN para elevar la landing a un nivel premium/editorial, sin tocar la web original.
+
+Pasos obligatorios:
+1. Lee AGENTS.md, DESIGN.md, config/brand.json, src/app/[locale]/page.tsx y las secciones actuales.
+2. Escribe .sisyphus/evidence/open-design-comparison/diagnosis-and-direction.md con:
+   - diagnóstico breve de qué falla ahora,
+   - propuesta visual concreta,
+   - qué vas a cambiar.
+3. Implementa una mejora ambiciosa pero acotada que se note claramente. Prioriza hero/top framing + una sección intermedia + CTA/cierre. Si el tiempo da, mejora más secciones.
+4. No añadas dependencias. No inventes métricas/testimonios/clientes. No uses lorem ipsum. No edites .opencode.
+5. Usa lima #AFD60D con intención, estética black/white/gray premium, layouts menos obvios, narrativa de equipo web completo: developers, fotografía, ciberseguridad, diseño, auditoría, previews, iteración, reconstrucción.
+6. Ejecuta validaciones realistas: pnpm install si hace falta, pnpm lint/test/build si viable.
+7. Escribe .sisyphus/evidence/open-design-comparison/result.md con archivos tocados, cambios y checks.
+
+Restricción crítica: no uses herramientas de delegación ni background. Si algo tarda, haz una versión más pequeña y completa en lugar de quedarte esperando.

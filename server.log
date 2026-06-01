@@ -1,0 +1,1341 @@
+
+> landing-template@1.0.0 dev /tmp/opencode/afn-opendesign-sandbox
+> node ./node_modules/next/dist/bin/next dev --webpack "--hostname" "127.0.0.1" "--port" "3025"
+
+▲ Next.js 16.2.3 (webpack)
+- Local:         http://127.0.0.1:3025
+- Network:       http://127.0.0.1:3025
+✓ Ready in 310ms
+
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es" tree={[...]} params={{locale:"es"}} cacheNode={{rsc:{...}, ...}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                      ...
+          ...
+ 
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+ GET /es 200 in 4.5s (next.js: 3.7s, proxy.ts: 165ms, generate-params: 501ms, application-code: 649ms)
+ GET /es 200 in 249ms (next.js: 36ms, proxy.ts: 111ms, generate-params: 25ms, application-code: 102ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es" tree={[...]} params={{locale:"es"}} cacheNode={{rsc:{...}, ...}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                      ...
+          ...
+ 
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+ GET /es 200 in 106ms (next.js: 31ms, proxy.ts: 4ms, generate-params: 27ms, application-code: 70ms)
+ GET /es 200 in 129ms (next.js: 31ms, proxy.ts: 9ms, generate-params: 27ms, application-code: 89ms)
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+ GET /es 200 in 166ms (next.js: 30ms, proxy.ts: 4ms, generate-params: 26ms, application-code: 133ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es" tree={[...]} params={{locale:"es"}} cacheNode={{rsc:{...}, ...}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                      ...
+          ...
+ 
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+ GET /es 200 in 117ms (next.js: 31ms, proxy.ts: 7ms, generate-params: 27ms, application-code: 79ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es" tree={[...]} params={{locale:"es"}} cacheNode={{rsc:{...}, ...}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                      ...
+          ...
+ 
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+ GET /es 200 in 117ms (next.js: 28ms, proxy.ts: 3ms, generate-params: 24ms, application-code: 86ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es#photog..." tree={[...]} params={{locale:"es"}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                      ...
+          ...
+ 
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+ GET /es 200 in 96ms (next.js: 30ms, proxy.ts: 5ms, generate-params: 26ms, application-code: 62ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es#photog..." tree={[...]} params={{locale:"es"}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                      ...
+          ...
+ 
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+ GET /es 200 in 260ms (next.js: 120ms, proxy.ts: 6ms, generate-params: 30ms, application-code: 134ms)
+ GET /es 200 in 66ms (next.js: 11ms, proxy.ts: 7ms, generate-params: 37µs, application-code: 49ms)
+[browser] Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Image with src "/images/screenshots/trialworld-tienda.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET /es 200 in 347ms (next.js: 128ms, proxy.ts: 10ms, generate-params: 30ms, application-code: 209ms)
+ GET /es 200 in 128ms (next.js: 10ms, proxy.ts: 7ms, generate-params: 21µs, application-code: 110ms)
+[browser] Uncaught TypeError: next_image__WEBPACK_IMPORTED_MODULE_3__.default is not a constructor
+    at ScrollVideoSection[useEffect() > captureCurrentFrame] (src/components/sections/scroll-video.tsx:141:19)
+    at ScrollVideoSection[useEffect() > render > setTimeout()] (src/components/sections/scroll-video.tsx:187:15)
+  139 |       
+  140 |       offscreenCtx.current.drawImage(video, 0, 0, offscreenCanvas.current.width, offscree...
+> 141 |       const img = new Image();
+      |                   ^
+  142 |       img.src = offscreenCanvas.current.toDataURL("image/jpeg", 0.92);
+  143 |       frameCache.current.set(key, img);
+  144 |     };
+ GET /es 200 in 346ms (next.js: 152ms, proxy.ts: 6ms, generate-params: 28ms, application-code: 188ms)
+ GET /es 200 in 61ms (next.js: 10ms, proxy.ts: 8ms, generate-params: 22µs, application-code: 42ms)
+ GET /es 200 in 271ms (next.js: 115ms, proxy.ts: 5ms, generate-params: 33ms, application-code: 150ms)
+ GET /es 200 in 59ms (next.js: 13ms, proxy.ts: 8ms, generate-params: 38µs, application-code: 38ms)
+ GET /es 200 in 272ms (next.js: 123ms, proxy.ts: 8ms, generate-params: 33ms, application-code: 141ms)
+ GET /es 200 in 66ms (next.js: 13ms, proxy.ts: 7ms, generate-params: 28µs, application-code: 45ms)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (src/components/sections/hero-model.tsx:216:19)
+ GET /es 200 in 306ms (next.js: 162ms, proxy.ts: 9ms, generate-params: 31ms, application-code: 135ms)
+ GET /es 200 in 56ms (next.js: 10ms, proxy.ts: 8ms, generate-params: 33µs, application-code: 38ms)
+ GET /es 200 in 179ms (next.js: 81ms, proxy.ts: 6ms, generate-params: 34ms, application-code: 92ms)
+ GET /es 200 in 45ms (next.js: 6ms, proxy.ts: 8ms, generate-params: 28µs, application-code: 31ms)
+ GET /es 200 in 228ms (next.js: 93ms, proxy.ts: 5ms, generate-params: 38ms, application-code: 130ms)
+ GET /es 200 in 64ms (next.js: 13ms, proxy.ts: 8ms, generate-params: 29µs, application-code: 44ms)
+ GET /es 200 in 176ms (next.js: 82ms, proxy.ts: 3ms, generate-params: 37ms, application-code: 90ms)
+ GET /es 200 in 48ms (next.js: 7ms, proxy.ts: 6ms, generate-params: 33µs, application-code: 34ms)
+ GET /es 200 in 181ms (next.js: 74ms, proxy.ts: 5ms, generate-params: 33ms, application-code: 103ms)
+ GET /es 200 in 62ms (next.js: 10ms, proxy.ts: 5ms, generate-params: 27µs, application-code: 46ms)
+ GET /es 200 in 196ms (next.js: 81ms, proxy.ts: 4ms, generate-params: 33ms, application-code: 111ms)
+ GET /es 200 in 54ms (next.js: 10ms, proxy.ts: 8ms, generate-params: 26µs, application-code: 36ms)
+ GET /es 200 in 177ms (next.js: 73ms, proxy.ts: 3ms, generate-params: 33ms, application-code: 100ms)
+ GET /es 200 in 57ms (next.js: 11ms, proxy.ts: 6ms, generate-params: 25µs, application-code: 40ms)
+Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+Image with src "/images/screenshots/trialworld-tienda.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET /es 200 in 416ms (next.js: 37ms, proxy.ts: 4ms, generate-params: 33ms, application-code: 376ms)
+ GET /es 200 in 126ms (next.js: 36ms, proxy.ts: 6ms, generate-params: 33ms, application-code: 85ms)
+[browser] Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Image with src "/images/screenshots/trialworld-tienda.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es#photog..." tree={[...]} params={{locale:"es"}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                      ...
+          ...
+ 
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+ GET /es 200 in 158ms (next.js: 71ms, proxy.ts: 4ms, generate-params: 31ms, application-code: 83ms)
+ GET /es 200 in 45ms (next.js: 6ms, proxy.ts: 8ms, generate-params: 23µs, application-code: 31ms)
+ GET /es 200 in 177ms (next.js: 45ms, proxy.ts: 5ms, generate-params: 39ms, application-code: 127ms)
+ GET /es 200 in 48ms (next.js: 9ms, proxy.ts: 8ms, generate-params: 26µs, application-code: 32ms)
+ GET /es 200 in 214ms (next.js: 76ms, proxy.ts: 5ms, generate-params: 30ms, application-code: 133ms)
+ GET /es 200 in 67ms (next.js: 11ms, proxy.ts: 10ms, generate-params: 31µs, application-code: 47ms)
+ GET /es 200 in 329ms (next.js: 226ms, proxy.ts: 7ms, generate-params: 35ms, application-code: 95ms)
+ GET /es 200 in 49ms (next.js: 9ms, proxy.ts: 4ms, generate-params: 23µs, application-code: 36ms)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (src/components/sections/hero-model.tsx:216:19)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (src/components/sections/hero-model.tsx:216:19)
+ GET /es 200 in 277ms (next.js: 138ms, proxy.ts: 7ms, generate-params: 41ms, application-code: 133ms)
+ GET /es 200 in 57ms (next.js: 12ms, proxy.ts: 6ms, generate-params: 32µs, application-code: 39ms)
+ GET /es 200 in 253ms (next.js: 125ms, proxy.ts: 5ms, generate-params: 48ms, application-code: 124ms)
+ GET /es 200 in 60ms (next.js: 12ms, proxy.ts: 6ms, generate-params: 17µs, application-code: 42ms)
+ GET /es 200 in 221ms (next.js: 104ms, proxy.ts: 4ms, generate-params: 37ms, application-code: 113ms)
+ GET /es 200 in 45ms (next.js: 9ms, proxy.ts: 4ms, generate-params: 16µs, application-code: 32ms)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (src/components/sections/hero-model.tsx:216:19)
+ GET /es 200 in 310ms (next.js: 151ms, proxy.ts: 12ms, generate-params: 48ms, application-code: 148ms)
+ GET /es 200 in 73ms (next.js: 11ms, proxy.ts: 6ms, generate-params: 350µs, application-code: 56ms)
+Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+Image with src "/images/screenshots/trialworld-tienda.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET /es 200 in 675ms (next.js: 69ms, proxy.ts: 8ms, generate-params: 63ms, application-code: 598ms)
+ GET /es 200 in 213ms (next.js: 73ms, proxy.ts: 6ms, generate-params: 62ms, application-code: 133ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Image with src "/images/screenshots/trialworld-tienda.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es#photog..." tree={[...]} params={{locale:"es"}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                                <CustomCursor>
+                                  <motion.div className="pointer-ev..." style={{...}}>
++                                   <div
++                                     className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-diff..."
++                                     style={{transform:"translateX..."}}
++                                     ref={function}
++                                   >
+-                                   <script>
+                                  ...
+                                ...
+                      ...
+          ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at CustomCursor (src/components/ui/custom-cursor.tsx:50:7)
+    at LocaleLayout (src/app/[locale]/layout.tsx:87:9)
+  48 |   return (
+  49 |     <>
+> 50 |       <motion.div
+     |       ^
+  51 |         className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-differ...
+  52 |         style={{
+  53 |           x: cursorXSpring,
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (src/components/sections/hero-model.tsx:216:19)
+[browser] Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET /es 200 in 329ms (next.js: 159ms, proxy.ts: 9ms, generate-params: 44ms, application-code: 161ms)
+ GET /es 200 in 96ms (next.js: 12ms, proxy.ts: 5ms, generate-params: 29µs, application-code: 79ms)
+Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET /es 200 in 356ms (next.js: 48ms, proxy.ts: 4ms, generate-params: 44ms, application-code: 304ms)
+ GET /es 200 in 147ms (next.js: 47ms, proxy.ts: 4ms, generate-params: 43ms, application-code: 96ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es#photog..." tree={[...]} params={{locale:"es"}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                                <CustomCursor>
+                                  <motion.div className="pointer-ev..." style={{...}}>
++                                   <div
++                                     className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-diff..."
++                                     style={{transform:"translateX..."}}
++                                     ref={function}
++                                   >
+-                                   <script>
+                                  ...
+                                ...
+                      ...
+          ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at CustomCursor (src/components/ui/custom-cursor.tsx:50:7)
+    at LocaleLayout (src/app/[locale]/layout.tsx:87:9)
+  48 |   return (
+  49 |     <>
+> 50 |       <motion.div
+     |       ^
+  51 |         className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-differ...
+  52 |         style={{
+  53 |           x: cursorXSpring,
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (src/components/sections/hero-model.tsx:216:19)
+ GET /es 200 in 128ms (next.js: 45ms, proxy.ts: 4ms, generate-params: 43ms, application-code: 78ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es#photog..." tree={[...]} params={{locale:"es"}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                                <CustomCursor>
+                                  <motion.div className="pointer-ev..." style={{...}}>
++                                   <div
++                                     className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-diff..."
++                                     style={{transform:"translateX..."}}
++                                     ref={function}
++                                   >
+-                                   <script>
+                                  ...
+                                ...
+                      ...
+          ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at CustomCursor (src/components/ui/custom-cursor.tsx:50:7)
+    at LocaleLayout (src/app/[locale]/layout.tsx:87:9)
+  48 |   return (
+  49 |     <>
+> 50 |       <motion.div
+     |       ^
+  51 |         className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-differ...
+  52 |         style={{
+  53 |           x: cursorXSpring,
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (src/components/sections/hero-model.tsx:216:19)
+ GET /es 200 in 214ms (next.js: 107ms, proxy.ts: 7ms, generate-params: 43ms, application-code: 100ms)
+ GET /es 200 in 54ms (next.js: 9ms, proxy.ts: 5ms, generate-params: 24µs, application-code: 40ms)
+[browser] ./src/components/sections/scroll-video.tsx
+Error:   x Expected ',', got ';'
+     ,-[/tmp/opencode/afn-opendesign-sandbox/src/components/sections/scroll-video.tsx:105:1]
+ 102 |         return;
+ 103 |       }
+ 104 |       
+ 105 |       const rvfc = (video as HTMLVideoElement &amp; { requestVideoFrameCallback?: (cb: () => void) => number }).requestVideoFrameCallback;
+     :                                                   ^
+ 106 |       if (rvfc) {
+ 107 |         rvfc.call(video, captureFrame);
+ 108 |       } else {
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/scroll-video.tsx
+./src/app/[locale]/page.tsx 
+⨯ ./src/components/sections/scroll-video.tsx
+Error:   x Expected ',', got ';'
+     ,-[/tmp/opencode/afn-opendesign-sandbox/src/components/sections/scroll-video.tsx:105:1]
+ 102 |         return;
+ 103 |       }
+ 104 |       
+ 105 |       const rvfc = (video as HTMLVideoElement &amp; { requestVideoFrameCallback?: (cb: () => void) => number }).requestVideoFrameCallback;
+     :                                                   ^
+ 106 |       if (rvfc) {
+ 107 |         rvfc.call(video, captureFrame);
+ 108 |       } else {
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/scroll-video.tsx
+./src/app/[locale]/page.tsx
+[browser] ./src/components/sections/scroll-video.tsx
+Error:   x Expected ',', got ';'
+     ,-[/tmp/opencode/afn-opendesign-sandbox/src/components/sections/scroll-video.tsx:105:1]
+ 102 |         return;
+ 103 |       }
+ 104 |       
+ 105 |       const rvfc = (video as HTMLVideoElement &amp; { requestVideoFrameCallback?: (cb: () => void) => number }).requestVideoFrameCallback;
+     :                                                   ^
+ 106 |       if (rvfc) {
+ 107 |         rvfc.call(video, captureFrame);
+ 108 |       } else {
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/scroll-video.tsx
+./src/app/[locale]/page.tsx 
+⨯ ./src/components/sections/scroll-video.tsx
+Error:   x Expected ',', got ';'
+     ,-[/tmp/opencode/afn-opendesign-sandbox/src/components/sections/scroll-video.tsx:105:1]
+ 102 |         return;
+ 103 |       }
+ 104 |       
+ 105 |       const rvfc = (video as HTMLVideoElement &amp; { requestVideoFrameCallback?: (cb: () => void) => number }).requestVideoFrameCallback;
+     :                                                   ^
+ 106 |       if (rvfc) {
+ 107 |         rvfc.call(video, captureFrame);
+ 108 |       } else {
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/scroll-video.tsx
+./src/app/[locale]/page.tsx
+ GET /es 500 in 4.3s (next.js: 4.2s, proxy.ts: 9ms, application-code: 92ms)
+ GET /es 500 in 20ms (next.js: 4ms, proxy.ts: 4ms, application-code: 11ms)
+ GET /es 500 in 22ms (next.js: 5ms, proxy.ts: 5ms, application-code: 12ms)
+ GET /es 500 in 30ms (next.js: 7ms, proxy.ts: 5ms, application-code: 18ms)
+ GET /es 500 in 30ms (next.js: 15ms, proxy.ts: 5ms, application-code: 10ms)
+ GET /es 500 in 15ms (next.js: 5ms, proxy.ts: 4ms, application-code: 6ms)
+ GET /es 500 in 14ms (next.js: 4ms, proxy.ts: 4ms, application-code: 7ms)
+[browser] Uncaught ModuleBuildError: Module build failed (from ./node_modules/.pnpm/next@16.2.3_@babel+core@7.29.0_babel-plugin-react-compiler@1.0.0_react-dom@19.2.4_react@19.2.4__react@19.2.4/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error:   x Expected ',', got ';'
+     ,-[/tmp/opencode/afn-opendesign-sandbox/src/components/sections/scroll-video.tsx:105:1]
+ 102 |         return;
+ 103 |       }
+ 104 |       
+ 105 |       const rvfc = (video as HTMLVideoElement &amp; { requestVideoFrameCallback?: (cb: () => void) => number }).requestVideoFrameCallback;
+     :                                                   ^
+ 106 |       if (rvfc) {
+ 107 |         rvfc.call(video, captureFrame);
+ 108 |       } else {
+     `----
+
+
+Caused by:
+    Syntax Error
+[browser] ./src/components/sections/scroll-video.tsx
+Error:   x Expected ',', got ';'
+     ,-[/tmp/opencode/afn-opendesign-sandbox/src/components/sections/scroll-video.tsx:105:1]
+ 102 |         return;
+ 103 |       }
+ 104 |       
+ 105 |       const rvfc = (video as HTMLVideoElement &amp; { requestVideoFrameCallback?: (cb: () => void) => number }).requestVideoFrameCallback;
+     :                                                   ^
+ 106 |       if (rvfc) {
+ 107 |         rvfc.call(video, captureFrame);
+ 108 |       } else {
+     `----
+
+Caused by:
+    Syntax Error 
+○ Compiling /_error ...
+[browser] Uncaught ModuleBuildError: Module build failed (from ./node_modules/.pnpm/next@16.2.3_@babel+core@7.29.0_babel-plugin-react-compiler@1.0.0_react-dom@19.2.4_react@19.2.4__react@19.2.4/node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error:   x Expected ',', got ';'
+     ,-[/tmp/opencode/afn-opendesign-sandbox/src/components/sections/scroll-video.tsx:105:1]
+ 102 |         return;
+ 103 |       }
+ 104 |       
+ 105 |       const rvfc = (video as HTMLVideoElement &amp; { requestVideoFrameCallback?: (cb: () => void) => number }).requestVideoFrameCallback;
+     :                                                   ^
+ 106 |       if (rvfc) {
+ 107 |         rvfc.call(video, captureFrame);
+ 108 |       } else {
+     `----
+
+
+Caused by:
+    Syntax Error
+⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /es 200 in 722ms (next.js: 116ms, proxy.ts: 135ms, generate-params: 49ms, application-code: 471ms)
+ GET /es 200 in 101ms (next.js: 5ms, proxy.ts: 7ms, generate-params: 26µs, application-code: 89ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es#photog..." tree={[...]} params={{locale:"es"}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                                <CustomCursor>
+                                  <motion.div className="pointer-ev..." style={{...}}>
++                                   <div
++                                     className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-diff..."
++                                     style={{transform:"translateX..."}}
++                                     ref={function}
++                                   >
+-                                   <script>
+                                  ...
+                                ...
+                      ...
+          ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at CustomCursor (src/components/ui/custom-cursor.tsx:50:7)
+    at LocaleLayout (src/app/[locale]/layout.tsx:87:9)
+  48 |   return (
+  49 |     <>
+> 50 |       <motion.div
+     |       ^
+  51 |         className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-differ...
+  52 |         style={{
+  53 |           x: cursorXSpring,
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (src/components/sections/hero-model.tsx:216:19)
+ GET /es 200 in 290ms (next.js: 151ms, proxy.ts: 9ms, generate-params: 52ms, application-code: 129ms)
+ GET /es 200 in 57ms (next.js: 6ms, proxy.ts: 6ms, generate-params: 16µs, application-code: 46ms)
+ GET /es 200 in 188ms (next.js: 98ms, proxy.ts: 4ms, generate-params: 48ms, application-code: 86ms)
+ GET /es 200 in 45ms (next.js: 6ms, proxy.ts: 7ms, generate-params: 24µs, application-code: 32ms)
+ GET /es 200 in 208ms (next.js: 102ms, proxy.ts: 5ms, generate-params: 54ms, application-code: 101ms)
+ GET /es 200 in 48ms (next.js: 6ms, proxy.ts: 7ms, generate-params: 23µs, application-code: 34ms)
+Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET /es 200 in 407ms (next.js: 55ms, proxy.ts: 4ms, generate-params: 51ms, application-code: 348ms)
+ GET /es 200 in 153ms (next.js: 54ms, proxy.ts: 6ms, generate-params: 49ms, application-code: 93ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es#photog..." tree={[...]} params={{locale:"es"}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                                <CustomCursor>
+                                  <motion.div className="pointer-ev..." style={{...}}>
++                                   <div
++                                     className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-diff..."
++                                     style={{transform:"translateX..."}}
++                                     ref={function}
++                                   >
+-                                   <script>
+                                  ...
+                                ...
+                      ...
+          ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at CustomCursor (src/components/ui/custom-cursor.tsx:50:7)
+    at LocaleLayout (src/app/[locale]/layout.tsx:87:9)
+  48 |   return (
+  49 |     <>
+> 50 |       <motion.div
+     |       ^
+  51 |         className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-differ...
+  52 |         style={{
+  53 |           x: cursorXSpring,
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (src/components/sections/hero-model.tsx:216:19)
+ GET /es 200 in 264ms (next.js: 157ms, proxy.ts: 7ms, generate-params: 54ms, application-code: 101ms)
+ GET /es 200 in 56ms (next.js: 10ms, proxy.ts: 7ms, generate-params: 21µs, application-code: 39ms)
+Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET /es 200 in 351ms (next.js: 58ms, proxy.ts: 5ms, generate-params: 53ms, application-code: 288ms)
+ GET /es 200 in 159ms (next.js: 57ms, proxy.ts: 4ms, generate-params: 52ms, application-code: 98ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es#photog..." tree={[...]} params={{locale:"es"}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                                <CustomCursor>
+                                  <motion.div className="pointer-ev..." style={{...}}>
++                                   <div
++                                     className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-diff..."
++                                     style={{transform:"translateX..."}}
++                                     ref={function}
++                                   >
+-                                   <script>
+                                  ...
+                                ...
+                      ...
+          ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at CustomCursor (src/components/ui/custom-cursor.tsx:50:7)
+    at LocaleLayout (src/app/[locale]/layout.tsx:87:9)
+  48 |   return (
+  49 |     <>
+> 50 |       <motion.div
+     |       ^
+  51 |         className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-differ...
+  52 |         style={{
+  53 |           x: cursorXSpring,
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (src/components/sections/hero-model.tsx:216:19)
+⚠ ./src/app/[locale]/page.tsx
+Attempted import error: 'ScrollVideoSection' is not exported from '@/components/sections/scroll-video' (imported as 'ScrollVideoSection').
+
+Import trace for requested module:
+./src/app/[locale]/page.tsx
+⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /es 200 in 263ms (next.js: 142ms, proxy.ts: 10ms, generate-params: 49ms, application-code: 111ms)
+⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /es 200 in 140ms (next.js: 10ms, proxy.ts: 8ms, generate-params: 25µs, application-code: 122ms)
+⨯ Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+    at ignore-listed frames {
+  digest: '203490554'
+}
+⨯ Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+    at ignore-listed frames {
+  digest: '203490554'
+}
+ GET /es 500 in 953ms (next.js: 8ms, proxy.ts: 6ms, generate-params: 27µs, application-code: 939ms)
+ GET /es 500 in 399ms (next.js: 57ms, proxy.ts: 6ms, generate-params: 53ms, application-code: 335ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Uncaught Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+
+Check the render method of `Page`.
+    at Page (src/app/[locale]/page.tsx:25:9)
+  23 |         <ManifestoSection locale={l} />
+  24 |         <CapabilitiesSection locale={l} />
+> 25 |         <ScrollVideoSection locale={l} />
+     |         ^
+  26 |         <ProcessSection locale={l} />
+  27 |         <PhotographySection locale={l} />
+  28 |         <ContactSection locale={l} />
+⚠ ./src/app/[locale]/page.tsx
+Attempted import error: 'ScrollVideoSection' is not exported from '@/components/sections/scroll-video' (imported as 'ScrollVideoSection').
+
+Import trace for requested module:
+./src/app/[locale]/page.tsx
+⨯ Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+    at ignore-listed frames {
+  digest: '203490554'
+}
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⨯ Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+    at ignore-listed frames {
+  digest: '203490554'
+}
+ GET /es 500 in 785ms (next.js: 74ms, proxy.ts: 6ms, generate-params: 67ms, application-code: 704ms)
+ GET /es 500 in 334ms (next.js: 4ms, proxy.ts: 7ms, generate-params: 24µs, application-code: 323ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Uncaught Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+
+Check the render method of `Page`.
+    at Page (src/app/[locale]/page.tsx:25:9)
+  23 |         <ManifestoSection locale={l} />
+  24 |         <CapabilitiesSection locale={l} />
+> 25 |         <ScrollVideoSection locale={l} />
+     |         ^
+  26 |         <ProcessSection locale={l} />
+  27 |         <PhotographySection locale={l} />
+  28 |         <ContactSection locale={l} />
+⨯ ReferenceError: ScrollVideoSection is not defined
+    at Page (src/app/[locale]/page.tsx:26:10)
+  24 |         <ManifestoSection locale={l} />
+  25 |         <CapabilitiesSection locale={l} />
+> 26 |         <ScrollVideoSection locale={l} />
+     |          ^
+  27 |         <ProcessSection locale={l} />
+  28 |         <PhotographySection locale={l} />
+  29 |         <ContactSection locale={l} /> {
+  digest: '2914077142'
+}
+⨯ ReferenceError: ScrollVideoSection is not defined
+    at Page (src/app/[locale]/page.tsx:26:10)
+  24 |         <ManifestoSection locale={l} />
+  25 |         <CapabilitiesSection locale={l} />
+> 26 |         <ScrollVideoSection locale={l} />
+     |          ^
+  27 |         <ProcessSection locale={l} />
+  28 |         <PhotographySection locale={l} />
+  29 |         <ContactSection locale={l} /> {
+  digest: '2914077142'
+}
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /es 500 in 436ms (next.js: 128ms, proxy.ts: 5ms, generate-params: 49ms, application-code: 303ms)
+ GET /es 500 in 95ms (next.js: 7ms, proxy.ts: 8ms, generate-params: 26µs, application-code: 80ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Uncaught ReferenceError: ScrollVideoSection is not defined
+    at Page (src/app/[locale]/page.tsx:26:10)
+  24 |         <ManifestoSection locale={l} />
+  25 |         <CapabilitiesSection locale={l} />
+> 26 |         <ScrollVideoSection locale={l} />
+     |          ^
+  27 |         <ProcessSection locale={l} />
+  28 |         <PhotographySection locale={l} />
+  29 |         <ContactSection locale={l} />
+Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /es 200 in 469ms (next.js: 91ms, proxy.ts: 3ms, generate-params: 48ms, application-code: 375ms)
+ GET /es 200 in 88ms (next.js: 5ms, proxy.ts: 6ms, generate-params: 17µs, application-code: 77ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es#photog..." tree={[...]} params={{locale:"es"}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                                <CustomCursor>
+                                  <motion.div className="pointer-ev..." style={{...}}>
++                                   <div
++                                     className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-diff..."
++                                     style={{transform:"translateX..."}}
++                                     ref={function}
++                                   >
+-                                   <script>
+                                  ...
+                                ...
+                      ...
+          ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at CustomCursor (src/components/ui/custom-cursor.tsx:50:7)
+    at LocaleLayout (src/app/[locale]/layout.tsx:87:9)
+  48 |   return (
+  49 |     <>
+> 50 |       <motion.div
+     |       ^
+  51 |         className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-differ...
+  52 |         style={{
+  53 |           x: cursorXSpring,
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (src/components/sections/hero-model.tsx:216:19)
+ GET /es 200 in 122ms (next.js: 53ms, proxy.ts: 3ms, generate-params: 48ms, application-code: 66ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es#photog..." tree={[...]} params={{locale:"es"}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                                <CustomCursor>
+                                  <motion.div className="pointer-ev..." style={{...}}>
++                                   <div
++                                     className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-diff..."
++                                     style={{transform:"translateX..."}}
++                                     ref={function}
++                                   >
+-                                   <script>
+                                  ...
+                                ...
+                      ...
+          ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at CustomCursor (src/components/ui/custom-cursor.tsx:50:7)
+    at LocaleLayout (src/app/[locale]/layout.tsx:87:9)
+  48 |   return (
+  49 |     <>
+> 50 |       <motion.div
+     |       ^
+  51 |         className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-differ...
+  52 |         style={{
+  53 |           x: cursorXSpring,
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (src/components/sections/hero-model.tsx:216:19)
+ GET /es 200 in 199ms (next.js: 72ms, proxy.ts: 11ms, generate-params: 61ms, application-code: 115ms)
+ GET /es 200 in 41ms (next.js: 7ms, proxy.ts: 6ms, generate-params: 20µs, application-code: 27ms)
+ GET /es 200 in 297ms (next.js: 134ms, proxy.ts: 3ms, generate-params: 47ms, application-code: 159ms)
+ GET /es 200 in 62ms (next.js: 10ms, proxy.ts: 9ms, generate-params: 37µs, application-code: 43ms)
+ GET /es 200 in 209ms (next.js: 101ms, proxy.ts: 4ms, generate-params: 47ms, application-code: 103ms)
+ GET /es 200 in 50ms (next.js: 8ms, proxy.ts: 7ms, generate-params: 17µs, application-code: 36ms)
+Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+ GET /es 200 in 420ms (next.js: 55ms, proxy.ts: 4ms, generate-params: 51ms, application-code: 361ms)
+ GET /es 200 in 154ms (next.js: 58ms, proxy.ts: 5ms, generate-params: 54ms, application-code: 91ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es#photog..." tree={[...]} params={{locale:"es"}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                                <CustomCursor>
+                                  <motion.div className="pointer-ev..." style={{...}}>
++                                   <div
++                                     className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-diff..."
++                                     style={{transform:"translateX..."}}
++                                     ref={function}
++                                   >
+-                                   <script>
+                                  ...
+                                ...
+                      ...
+          ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at CustomCursor (src/components/ui/custom-cursor.tsx:50:7)
+    at LocaleLayout (src/app/[locale]/layout.tsx:87:9)
+  48 |   return (
+  49 |     <>
+> 50 |       <motion.div
+     |       ^
+  51 |         className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-differ...
+  52 |         style={{
+  53 |           x: cursorXSpring,
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (src/components/sections/hero-model.tsx:216:19)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[browser] Uncaught ReferenceError: opacity is not defined
+    at VideoAnimationSection (src/components/sections/scroll-video.tsx:210:16)
+    at Page (src/app/[locale]/page.tsx:27:9)
+  208 |       <m.div
+  209 |         className="sticky top-0 h-screen w-full overflow-hidden bg-black"
+> 210 |         style={{ opacity }}
+      |                ^
+  211 |       >
+  212 |         <canvas
+  213 |           ref={canvasRef}
+⨯ ReferenceError: opacity is not defined
+    at VideoAnimationSection (src/components/sections/scroll-video.tsx:210:18)
+  208 |       <m.div
+  209 |         className="sticky top-0 h-screen w-full overflow-hidden bg-black"
+> 210 |         style={{ opacity }}
+      |                  ^
+  211 |       >
+  212 |         <canvas
+  213 |           ref={canvasRef} {
+  digest: '2192732108'
+}
+⨯ ReferenceError: opacity is not defined
+    at VideoAnimationSection (src/components/sections/scroll-video.tsx:210:18)
+  208 |       <m.div
+  209 |         className="sticky top-0 h-screen w-full overflow-hidden bg-black"
+> 210 |         style={{ opacity }}
+      |                  ^
+  211 |       >
+  212 |         <canvas
+  213 |           ref={canvasRef} {
+  digest: '2192732108'
+}
+ GET /es 500 in 555ms (next.js: 130ms, proxy.ts: 11ms, generate-params: 51ms, application-code: 413ms)
+ GET /es 500 in 91ms (next.js: 5ms, proxy.ts: 4ms, generate-params: 33µs, application-code: 82ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Uncaught ReferenceError: opacity is not defined
+    at VideoAnimationSection (src/components/sections/scroll-video.tsx:210:16)
+    at Page (src/app/[locale]/page.tsx:27:9)
+  208 |       <m.div
+  209 |         className="sticky top-0 h-screen w-full overflow-hidden bg-black"
+> 210 |         style={{ opacity }}
+      |                ^
+  211 |       >
+  212 |         <canvas
+  213 |           ref={canvasRef}
+Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /es 200 in 470ms (next.js: 91ms, proxy.ts: 5ms, generate-params: 52ms, application-code: 374ms)
+ GET /es 200 in 144ms (next.js: 14ms, proxy.ts: 7ms, generate-params: 35µs, application-code: 123ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Image with src "/images/screenshots/aerotf-home.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Image with src "/images/screenshots/trialworld-hero.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+                <HTTPAccessFallbackErrorBoundary pathname="/es" notFound={{...}} forbidden={undefined} ...>
+                  <RedirectBoundary>
+                    <RedirectErrorBoundary router={{...}}>
+                      <InnerLayoutRouter url="/es#photog..." tree={[...]} params={{locale:"es"}} ...>
+                        <SegmentViewNode type="layout" pagePath="[locale]/l...">
+                          <SegmentTrieNode>
+                          <link>
+                          <LocaleLayout>
+                            <html lang="es" suppressHydrationWarning={true} className="__variable...">
+                              <head>
+                              <body
+-                               cz-shortcut-listen="true"
+                              >
+                                <CustomCursor>
+                                  <motion.div className="pointer-ev..." style={{...}}>
++                                   <div
++                                     className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-diff..."
++                                     style={{transform:"translateX..."}}
++                                     ref={function}
++                                   >
+-                                   <script>
+                                  ...
+                                ...
+                      ...
+          ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at CustomCursor (src/components/ui/custom-cursor.tsx:50:7)
+    at LocaleLayout (src/app/[locale]/layout.tsx:87:9)
+  48 |   return (
+  49 |     <>
+> 50 |       <motion.div
+     |       ^
+  51 |         className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-differ...
+  52 |         style={{
+  53 |           x: cursorXSpring,
+[browser] Please ensure that the container has a non-static position, like 'relative', 'fixed', or 'absolute' to ensure scroll offset is calculated correctly.
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (webpack-internal:///(app-pages-browser)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (src/components/sections/hero-model.tsx:216:19)
