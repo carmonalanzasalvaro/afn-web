@@ -1,0 +1,38 @@
+$ eslint
+
+/home/alvaro/Escritorio/AFN/Landing/afn-web/src/components/sections/scroll-video.tsx
+  82:9  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+
+/home/alvaro/Escritorio/AFN/Landing/afn-web/src/components/ui/animated-text.tsx
+  19:8  warning  'Tag' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/home/alvaro/Escritorio/AFN/Landing/afn-web/src/components/ui/scroll-effects.tsx
+  47:3  warning  'fromColor' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+✖ 3 problems (0 errors, 3 warnings)
+
+$ node ./node_modules/next/dist/bin/next build
+▲ Next.js 16.2.3 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.1s
+  Running TypeScript ...
+  Finished TypeScript in 3.1s ...
+  Collecting page data using 4 workers ...
+  Generating static pages using 4 workers (0/4) ...
+  Generating static pages using 4 workers (1/4) 
+  Generating static pages using 4 workers (2/4) 
+  Generating static pages using 4 workers (3/4) 
+✓ Generating static pages using 4 workers (4/4) in 261ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /_not-found
+└ ƒ /[locale]
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

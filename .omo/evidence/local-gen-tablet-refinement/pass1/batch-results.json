@@ -1,0 +1,158 @@
+{
+  "services": [
+    {
+      "seed": 52001,
+      "prompt_id": "dafc7ad2-6af5-4bcf-a881-22e28f9972d9",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/services-52001_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/services/services-seed-52001.png"
+    },
+    {
+      "seed": 52002,
+      "prompt_id": "15a84102-166e-4355-a11a-617cb7946b61",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/services-52002_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/services/services-seed-52002.png"
+    },
+    {
+      "seed": 52003,
+      "prompt_id": "ff511389-7084-4f06-932d-fd191125fd36",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/services-52003_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/services/services-seed-52003.png"
+    },
+    {
+      "seed": 52004,
+      "prompt_id": "dd98421a-8c55-4bbd-8365-8d054cc3dfc3",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/services-52004_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/services/services-seed-52004.png"
+    }
+  ],
+  "process-audit": [
+    {
+      "seed": 53001,
+      "prompt_id": "6f45d76b-7a04-45ec-ac8b-19a4712b84a1",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-audit-53001_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-audit/process-audit-seed-53001.png"
+    },
+    {
+      "seed": 53002,
+      "prompt_id": "96c2db96-90e3-4954-97c0-2610610834af",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-audit-53002_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-audit/process-audit-seed-53002.png"
+    },
+    {
+      "seed": 53003,
+      "prompt_id": "93f04b99-d548-4ddb-ad6e-233676c03dbe",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-audit-53003_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-audit/process-audit-seed-53003.png"
+    },
+    {
+      "seed": 53004,
+      "prompt_id": "4b85d7a2-8575-45a7-93fc-d8c56a32f2ba",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-audit-53004_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-audit/process-audit-seed-53004.png"
+    }
+  ],
+  "process-direction": [
+    {
+      "seed": 54001,
+      "prompt_id": "821e692d-5b6b-4520-bd14-6c33368d704d",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-direction-54001_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-direction/process-direction-seed-54001.png"
+    },
+    {
+      "seed": 54002,
+      "prompt_id": "e2623231-46cd-4976-9904-bd8ae537f9e7",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-direction-54002_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-direction/process-direction-seed-54002.png"
+    },
+    {
+      "seed": 54003,
+      "prompt_id": "f6e738dd-c650-409d-99d6-2528fdeeab9e",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-direction-54003_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-direction/process-direction-seed-54003.png"
+    },
+    {
+      "seed": 54004,
+      "prompt_id": "e7d19176-9a87-4dad-a91b-204258e8e4f7",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-direction-54004_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-direction/process-direction-seed-54004.png"
+    }
+  ],
+  "process-testing": [
+    {
+      "seed": 55001,
+      "prompt_id": "460cbb0e-94cf-49cb-923e-75f8903f5d83",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-testing-55001_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-testing/process-testing-seed-55001.png"
+    },
+    {
+      "seed": 55002,
+      "prompt_id": "a9e10427-43bc-4b3d-a350-0518d46ef4a3",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-testing-55002_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-testing/process-testing-seed-55002.png"
+    },
+    {
+      "seed": 55003,
+      "prompt_id": "695966be-d402-4007-ad6b-93d199662b3c",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-testing-55003_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-testing/process-testing-seed-55003.png"
+    },
+    {
+      "seed": 55004,
+      "prompt_id": "5f87fd5b-6068-4741-ab76-92d47976231e",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-testing-55004_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-testing/process-testing-seed-55004.png"
+    }
+  ],
+  "process-launch": [
+    {
+      "seed": 56001,
+      "prompt_id": "4a81c579-d010-4d28-bcc1-754efb588ced",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-launch-56001_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-launch/process-launch-seed-56001.png"
+    },
+    {
+      "seed": 56002,
+      "prompt_id": "4c0d0a67-4588-4d0d-9fdd-2e9a48e1fe4e",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-launch-56002_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-launch/process-launch-seed-56002.png"
+    },
+    {
+      "seed": 56003,
+      "prompt_id": "f7a45465-f700-45ff-8da3-44dcae3dc6b3",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-launch-56003_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-launch/process-launch-seed-56003.png"
+    },
+    {
+      "seed": 56004,
+      "prompt_id": "257001f0-fca7-4827-8e73-852e1ac2a2a1",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/process-launch-56004_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/process-launch/process-launch-seed-56004.png"
+    }
+  ],
+  "contact": [
+    {
+      "seed": 57001,
+      "prompt_id": "cbc55da4-0d77-47e5-9f48-31f86fb3e0f1",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/contact-57001_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/contact/contact-seed-57001.png"
+    },
+    {
+      "seed": 57002,
+      "prompt_id": "e374e091-318c-42fb-8226-4bb33fd2ac8e",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/contact-57002_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/contact/contact-seed-57002.png"
+    },
+    {
+      "seed": 57003,
+      "prompt_id": "4196c797-c25e-43da-af60-8b71ca24f0ae",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/contact-57003_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/contact/contact-seed-57003.png"
+    },
+    {
+      "seed": 57004,
+      "prompt_id": "19330ade-6358-41f0-bfdc-f39eba7771dc",
+      "src": "/home/alvaro/.local/share/afn-local-gen/comfyui/output/local-gen-pass1/contact-57004_00001_.png",
+      "dst": ".omo/evidence/local-gen-tablet-refinement/pass1/contact/contact-seed-57004.png"
+    }
+  ]
+}

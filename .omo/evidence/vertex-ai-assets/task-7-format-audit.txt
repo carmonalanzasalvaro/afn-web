@@ -1,0 +1,7 @@
+-rw-rw-r-- 1 alvaro alvaro  77K jun  3 16:50 public/generated/landing-assets/afn-contact-briefing-v1.webp
+-rw-rw-r-- 1 alvaro alvaro  40K jun  3 16:52 public/generated/landing-assets/afn-hero-strip-v1.webp
+-rw-rw-r-- 1 alvaro alvaro  52K jun  3 16:50 public/generated/landing-assets/afn-process-audit-v1.webp
+-rw-rw-r-- 1 alvaro alvaro  81K jun  3 16:52 public/generated/landing-assets/afn-process-direction-v1.webp
+-rw-rw-r-- 1 alvaro alvaro 262K jun  3 16:50 public/generated/landing-assets/afn-process-launch-v1.webp
+-rw-rw-r-- 1 alvaro alvaro  62K jun  3 16:52 public/generated/landing-assets/afn-process-testing-v1.webp
+-rw-rw-r-- 1 alvaro alvaro  52K jun  3 16:52 public/generated/landing-assets/afn-services-asset-review-v1.webp

@@ -31,7 +31,7 @@ interface BrandTokenSet {
 }
 
 function deriveLightColors(colors: Brand["colors"]): BrandTokenSet {
-  const lightBackground = colors.background;
+  const lightBackground = "#FAFAF8";
   const lightForeground = colors.foreground;
   const lightAccent = colors.accent;
 
@@ -39,29 +39,29 @@ function deriveLightColors(colors: Brand["colors"]): BrandTokenSet {
     background: lightBackground,
     foreground: lightForeground,
     primary: colors.primary,
-    primaryForeground: lightBackground,
-    secondary: colors.secondary,
+    primaryForeground: "#FAFAF8",
+    secondary: "#F0F0EC",
     secondaryForeground: "#1a1a1a",
     accent: lightAccent,
     accentForeground: "#0a0a0a",
-    muted: "#eeeee6",
-    mutedForeground: "#3e3e36",
-    border: "#d8d8cf",
-    input: "#d8d8cf",
+    muted: "#E8E8E3",
+    mutedForeground: "#5a5a52",
+    border: "#D8D8D2",
+    input: "#D8D8D2",
     ring: lightAccent,
-    card: "#fff8ec",
+    card: "#FFFFFF",
     cardForeground: "#111111",
-    popover: "#fff8ec",
+    popover: "#FFFFFF",
     popoverForeground: "#111111",
     destructive: "#d64545",
     destructiveForeground: "#ffffff",
-    sidebarBackground: "#fff8ec",
+    sidebarBackground: "#FAFAF8",
     sidebarForeground: "#111111",
     sidebarPrimary: lightAccent,
     sidebarPrimaryForeground: "#111111",
-    sidebarAccent: colors.secondary,
+    sidebarAccent: "#F0F0EC",
     sidebarAccentForeground: "#1a1a1a",
-    sidebarBorder: "#d4d4d4",
+    sidebarBorder: "#D8D8D2",
     sidebarRing: lightAccent,
   };
 }
@@ -74,7 +74,7 @@ function deriveDarkColors(colors: Brand["colors"]): BrandTokenSet {
     foreground: "#f4f5ea",
     primary: "#f4f5ea",
     primaryForeground: "#0d0d0f",
-    secondary: "#191b20",
+    secondary: "#1a1a1c",
     secondaryForeground: "#f4f5ea",
     accent: darkAccent,
     accentForeground: "#0d0d0f",

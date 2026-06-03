@@ -79,7 +79,11 @@ function extractVideoFrames(videoSrc: string): Promise<ImageBitmap[]> {
       if (!finished) {
         finished = true;
         cleanup();
-        frames.length > 0 ? resolve(frames) : reject(new Error("Extraction timeout"));
+        if (frames.length > 0) {
+          resolve(frames);
+        } else {
+          reject(new Error("Extraction timeout"));
+        }
       }
     }, 60000);
   });
@@ -204,7 +208,7 @@ export function VideoAnimationSection({ locale }: VideoAnimationSectionProps) {
   }, [frames, scrollYProgress]);
 
   return (
-    <section ref={containerRef} className="relative">
+    <section ref={containerRef} data-section="scroll-video" className="relative">
       <div className="sticky top-0 h-screen w-full overflow-hidden bg-black"
       >
         <canvas

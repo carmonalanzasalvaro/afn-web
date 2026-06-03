@@ -1,0 +1,42 @@
+Checkpoint files will always be loaded safely.
+Total VRAM 24060 MB, total RAM 31270 MB
+pytorch version: 2.12.0+cu130
+Set vram state to: NORMAL_VRAM
+Device: cuda:0 NVIDIA GeForce RTX 4090 : cudaMallocAsync
+Using async weight offloading with 2 streams
+Enabled pinned memory 29706.0
+Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['apply_rope', 'apply_rope1', 'apply_rope_split_half', 'apply_rope_split_half1', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'gemv_awq_w4a16', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'stochastic_rounding_fp8']}
+Found comfy_kitchen backend triton: {'available': True, 'disabled': True, 'unavailable_reason': None, 'capabilities': ['apply_rope', 'apply_rope1', 'apply_rope_split_half', 'apply_rope_split_half1', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8']}
+Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['apply_rope', 'apply_rope1', 'apply_rope_split_half', 'apply_rope_split_half1', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'gemv_awq_w4a16', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'stochastic_rounding_fp8']}
+Using pytorch attention
+Python version: 3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]
+ComfyUI version: 0.9.2
+ComfyUI frontend version: 1.36.14
+[Prompt Server] web root: /home/alvaro/.local/share/afn-local-gen/venv/lib/python3.12/site-packages/comfyui_frontend_package/static
+
+Import times for custom nodes:
+   0.0 seconds: /home/alvaro/.local/share/afn-local-gen/comfyui/custom_nodes/websocket_image_save.py
+
+Context impl SQLiteImpl.
+Will assume non-transactional DDL.
+Assets scan(roots=['models']) completed in 0.020s (created=3, skipped_existing=11, total_seen=14)
+Starting server
+
+Traceback (most recent call last):
+  File "/home/alvaro/.local/share/afn-local-gen/comfyui/main.py", line 410, in <module>
+    event_loop.run_until_complete(x)
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/alvaro/.local/share/afn-local-gen/comfyui/main.py", line 392, in start_all
+    await run(prompt_server, address=args.listen, port=args.port, verbose=not args.dont_print_server, call_on_start=call_on_start)
+  File "/home/alvaro/.local/share/afn-local-gen/comfyui/main.py", line 281, in run
+    await asyncio.gather(
+  File "/home/alvaro/.local/share/afn-local-gen/comfyui/server.py", line 1188, in start_multi_address
+    await site.start()
+  File "/home/alvaro/.local/share/afn-local-gen/venv/lib/python3.12/site-packages/aiohttp/web_runner.py", line 138, in start
+    self._server = await loop.create_server(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 1572, in create_server
+    raise OSError(err.errno, msg) from None
+OSError: [Errno 98] error while attempting to bind on address ('127.0.0.1', 8199): address already in use

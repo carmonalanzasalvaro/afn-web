@@ -1,0 +1,22 @@
+2026-05-26 LSP diagnostics could not initialize in this environment because the configured global typescript-language-server path is missing (D:\home\alvaro\.bun\install\global\node_modules\typescript-language-server\lib\cli.mjs). Used bun run build TypeScript phase as the available type verification for Task 2.
+2026-05-26 Browser QA initially hit a stale next-server on :3000; replaced it with the freshly built production server before final Task 2 evidence capture so required localhost:3000 URLs reflect current code.
+2026-05-26 Task 2 verification failure root cause: desktop control rendering depended on isDesktopCinematic && !prefersReducedMotion, so a JS media/reduced-motion state mismatch could leave only the static fallback in the DOM; desktop CSS then hid that fallback at 1440px, producing zero-size/unreachable controls despite the CSS media query matching.
+2026-05-26 Task 2 reduced-motion verification failure root cause: the desktop shell was mounted unconditionally, but StaticProcessAnchor was still gated by !isDesktopCinematic || shouldUseReducedMotion. When the Motion reduced-motion hook lagged or returned false during the verifier's reduced-motion navigation, CSS hid the desktop shell and no static fallback was mounted, leaving no visible phase controls.
+2026-05-26 Task 3 QA gotchas: the browser context initially emulated prefers-reduced-motion: reduce, which correctly hid the cinematic desktop layer; set Playwright media to no-preference for desktop cinematic evidence. Also had to kill a stale next-server on :3000 and restart after rebuilding before the browser served the new active-card markup.
+2026-05-26 Task 4 verification: LSP diagnostics still cannot initialize because the configured global typescript-language-server path is missing; bun run lint and bun run build, including the Next TypeScript phase, passed after the fallback change.
+2026-05-26 Task 4 failed-verification follow-up: localhost:3000 was serving an old cached process bundle with five fallback articles and 34px number-only chips. The current source and production bundle contain data-task4-active-card; killing stale PID 72111, rebuilding, restarting :3000, and disabling browser cache/cache-busting the URL made the correct single-card fallback visible.
+
+2026-05-26 Task 5 verification note: next dev starts but exits in this environment with a Turbopack lockfile permission error after readiness, so final browser evidence used bun run build plus bun run start on localhost:3000. LSP diagnostics still fail at initialize because the configured global typescript-language-server path is missing; lint and Next build passed.
+- 2026-05-26: Final review evidence set was incomplete for F2/F3 naming expectations; only `f1-plan-compliance.md` was present, so deeper scope review had to rely on task evidence plus focused diff inspection.
+
+- LSP diagnostics could not run in this environment because typescript-language-server is missing from the configured path; relied on lint/build plus browser sanity check instead.
+
+- 2026-05-26: Restored stray `bun.lock` drift back to the repo baseline only; left Proceso AFN source files and evidence untouched, then re-ran `bun run lint` and `bun run build` successfully.
+
+- Reverted out-of-scope drift in src/components/sections/cta.tsx, hero.tsx, and process.tsx back to repo baseline so F1 only reflects in-scope proceso timeline work.
+
+- 2026-05-26 F4 scope-fidelity note: package-related files still show broad git churn, but the current `package.json` diff is content-identical and reads as non-semantic formatting/EOL noise rather than Section 2 dependency drift. This can confuse later audits unless normalized separately.
+
+- 2026-05-26 F3 manual QA: REJECT. Fresh browser sweep of `/es?final=f3#proceso` found overflow 0 and working controls at all required viewports, but 1920x1080 still has visible Proceso headline/control collision; geometry also reports intro/control overlap at 1536x864 and 1920x1080. Evidence: `.sisyphus/evidence/f3-manual-qa.md`, `f3-viewport-sweep.json`, `f3-manual-qa-screenshots/f3-1920x1080.png`.
+
+- 2026-05-26 F3 rerun manual QA: APPROVE. Fresh `/es?final=f3-rerun#proceso` browser sweep at all required viewports found overflow 0, no page errors, five controls, one active control/card, and no desktop headline/control collision at 1440x900, 1536x864, 1920x1080, or 1440x700. Evidence: `.sisyphus/evidence/f3-manual-qa.md`, `f3-rerun-viewport-sweep.json`, and `f3-rerun-manual-qa-screenshots/`.

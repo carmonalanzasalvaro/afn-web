@@ -1,0 +1,15 @@
+Total messages: 24 (Errors: 2, Warnings: 13)
+Returning 3 messages for level "error"
+
+[ERROR] Frame extraction failed: Error: Video load failed
+    at video.addEventListener.once (webpack-internal:///(app-pages-browser)/./src/components/sections/scroll-video.tsx:75:52) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ERROR] THREE.THREE.WebGLProgram: Shader Error 0 - VALIDATE_STATUS false
+
+Material Name: 
+Material Type: MeshPhysicalMaterial
+
+Program Info Log: 
+
+ @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57
+[ERROR] Frame extraction failed: Error: Video load failed
+    at video.addEventListener.once (webpack-internal:///(app-pages-browser)/./src/components/sections/scroll-video.tsx:75:52) @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/userspace/app/errors/intercept-console-error.js:57

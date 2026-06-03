@@ -1,0 +1,298 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "AFN" [ref=e4] [cursor=pointer]:
+        - /url: "#"
+        - img "AFN" [ref=e5]
+      - navigation [ref=e6]:
+        - link "Servicios" [ref=e7] [cursor=pointer]:
+          - /url: "#capabilities"
+          - text: Servicios
+        - link "Trabajo" [ref=e8] [cursor=pointer]:
+          - /url: "#work"
+          - text: Trabajo
+        - link "Proceso" [ref=e9] [cursor=pointer]:
+          - /url: "#process"
+          - text: Proceso
+        - link "Contacto" [ref=e10] [cursor=pointer]:
+          - /url: "#contact"
+          - text: Contacto
+      - link "Hablemos" [ref=e12] [cursor=pointer]:
+        - /url: "#contact"
+  - main [ref=e13]:
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - img "AFN" [ref=e25]
+          - paragraph [ref=e26]: AFN · Madrid
+        - heading "Tu equipo web, sin montar equipo" [level=1] [ref=e27]:
+          - generic [ref=e29]: Tu equipo web,
+          - generic [ref=e31]: sin montar equipo
+        - paragraph [ref=e32]: Web, identidad, contenido visual y estructura técnica pensados como un mismo sistema.
+        - img "AFN studio workspace" [ref=e35]
+        - link "Cuéntanos tu proyecto →" [ref=e45] [cursor=pointer]:
+          - /url: "#contact"
+          - generic [ref=e47]:
+            - text: Cuéntanos tu proyecto
+            - generic [ref=e48]: →
+      - generic "Logo 3D de AFN girando" [ref=e50]
+    - generic [ref=e57]:
+      - generic [ref=e58]:
+        - generic [ref=e59]: Producto
+        - heading "También construimos SaaS" [level=2] [ref=e60]
+        - paragraph [ref=e61]: Dashboards, paneles de control y herramientas internas pensadas como producto. Diseño de interfaz, arquitectura de datos y despliegue en una sola operación.
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - generic [ref=e76]:
+            - generic [ref=e77]: AFN Console
+            - generic [ref=e78]: Operations
+          - generic [ref=e79]:
+            - generic [ref=e80]: Live
+            - generic [ref=e81]: v2.4
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - generic [ref=e84]: Requests
+            - generic [ref=e85]: 24.8K
+            - generic [ref=e87]: ↑ 12.3%
+          - generic [ref=e88]:
+            - generic [ref=e89]: Latency
+            - generic [ref=e90]: 42ms
+            - generic [ref=e92]: ↓ 8.1%
+          - generic [ref=e93]:
+            - generic [ref=e94]: Uptime
+            - generic [ref=e95]: 99.97%
+            - generic [ref=e96]: 30d window
+          - generic [ref=e97]:
+            - generic [ref=e98]: Errors
+            - generic [ref=e99]: 0.02%
+            - generic [ref=e101]: ↓ 0.01%
+        - generic [ref=e102]:
+          - generic [ref=e103]:
+            - generic [ref=e104]:
+              - generic [ref=e105]: Traffic
+              - generic [ref=e106]: 24h
+            - img [ref=e108]
+          - generic [ref=e114]:
+            - generic [ref=e115]:
+              - generic [ref=e116]: Compute
+              - generic [ref=e117]: 7d
+            - img [ref=e119]
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - generic [ref=e127]: Deployments
+            - generic [ref=e128]: 3 Active
+          - generic [ref=e129]:
+            - generic [ref=e130]: Service
+            - generic [ref=e131]: Region
+            - generic [ref=e132]: Status
+            - generic [ref=e133]: Version
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic [ref=e136]: api-gateway
+              - generic [ref=e137]: eu-west-1
+              - generic [ref=e138]: Healthy
+              - generic [ref=e140]: v2.4.1
+            - generic [ref=e141]:
+              - generic [ref=e142]: auth-service
+              - generic [ref=e143]: eu-west-1
+              - generic [ref=e144]: Healthy
+              - generic [ref=e146]: v1.8.3
+            - generic [ref=e147]:
+              - generic [ref=e148]: web-client
+              - generic [ref=e149]: us-east-1
+              - generic [ref=e150]: Healthy
+              - generic [ref=e152]: v3.1.0
+            - generic [ref=e153]:
+              - generic [ref=e154]: analytics
+              - generic [ref=e155]: eu-west-1
+              - generic [ref=e156]: Deploying
+              - generic [ref=e158]: v1.2.0
+        - generic [ref=e163]: "Auto-scaling triggered: web-client +2 instances"
+    - generic [ref=e167]:
+      - paragraph [ref=e168]: Criterio
+      - generic [ref=e169]:
+        - heading "Antes de diseñar una landing, reducimos incertidumbre." [level=2] [ref=e170]
+        - paragraph [ref=e171]: Definimos dirección, revisamos riesgo técnico y bajamos a preview lo que otras agencias dejan en promesa.
+      - generic [ref=e173]:
+        - generic [ref=e174]: preview temprano
+        - generic [ref=e175]: auditoría técnica
+        - generic [ref=e176]: assets propios
+        - generic [ref=e177]: reconstrucción si hace falta
+    - generic [ref=e179]:
+      - paragraph [ref=e181]: Mesa de producción
+      - paragraph [ref=e183]: No contratamos disciplinas sueltas. Montamos un sistema de trabajo que une desarrollo, dirección visual, fotografía y revisión técnica.
+      - generic [ref=e184]:
+        - navigation "Disciplinas" [ref=e186]:
+          - button "Desarrollo" [pressed] [ref=e187]: Desarrollo
+          - button "Diseño" [ref=e190]: Diseño
+          - button "Foto" [ref=e193]: Foto
+          - button "Seguridad" [ref=e196]: Seguridad
+        - generic [ref=e199]:
+          - generic [ref=e201]:
+            - text: "01"
+            - heading "Auditoría" [level=3] [ref=e204]
+            - paragraph [ref=e205]: Vemos estructura, riesgo y puntos débiles antes de prometer nada.
+            - img [ref=e208]
+          - generic [ref=e212]:
+            - text: "02"
+            - heading "Preview" [level=3] [ref=e215]
+            - paragraph [ref=e216]: Bajamos el criterio a una dirección visible pronto, no al final.
+            - img [ref=e219]
+          - generic [ref=e223]:
+            - text: "03"
+            - heading "Iteración" [level=3] [ref=e226]
+            - paragraph [ref=e227]: Corregimos con material real y decisiones claras, no con capas de ruido.
+            - img "Revisión de assets" [ref=e230]
+            - img [ref=e233]
+          - generic [ref=e237]:
+            - text: "04"
+            - heading "Reconstrucción si hace falta" [level=3] [ref=e240]
+            - paragraph [ref=e241]: Si la primera dirección no sostiene marca ni negocio, rehacemos.
+            - img [ref=e244]
+    - paragraph [ref=e253]: Cargando...
+    - generic [ref=e256]:
+      - generic [ref=e257]:
+        - paragraph [ref=e258]: Trabajo
+        - heading "Proyectos reales" [level=2] [ref=e259]
+        - paragraph [ref=e260]: Esto es lo que pasa cuando un equipo dedicado se pone manos a la obra. Sin plantillas, sin atajos.
+      - generic [ref=e261]:
+        - generic [ref=e262]:
+          - generic [ref=e263]:
+            - img "AeroTF" [ref=e264]
+            - generic [ref=e266]:
+              - generic [ref=e267]:
+                - generic [ref=e268]: Distribuidor aeroespacial
+                - generic [ref=e269]: "2024"
+              - heading "AeroTF" [level=3] [ref=e270]
+          - generic [ref=e271]:
+            - paragraph [ref=e272]: Web corporativa con gestión de inventario de miles de referencias de piezas aeroespaciales. Desarrollo a medida con panel de administración.
+            - generic [ref=e273]:
+              - generic [ref=e274]: Ver detalles
+              - generic [ref=e275]: →
+        - generic [ref=e276]:
+          - generic [ref=e277]:
+            - img "TrialWorld" [ref=e278]
+            - generic [ref=e280]:
+              - generic [ref=e281]:
+                - generic [ref=e282]: E-commerce · PrestaShop
+                - generic [ref=e283]: "2023"
+              - heading "TrialWorld" [level=3] [ref=e284]
+          - generic [ref=e285]:
+            - paragraph [ref=e286]: Tienda online de motos trial con catálogo masivo, módulos custom y dashboard de rentabilidad. Conexión directa a sistemas de stock.
+            - generic [ref=e287]:
+              - generic [ref=e288]: Ver detalles
+              - generic [ref=e289]: →
+        - generic [ref=e290]:
+          - generic [ref=e291]:
+            - img "SaaS Interno" [ref=e292]
+            - generic [ref=e294]:
+              - generic [ref=e295]:
+                - generic [ref=e296]: Dashboard · Métricas
+                - generic [ref=e297]: "2025"
+              - heading "SaaS Interno" [level=3] [ref=e298]
+          - generic [ref=e299]:
+            - paragraph [ref=e300]: Panel de control privado para gestión de rentabilidad, inventario y KPIs en tiempo real. Visualización de datos y alertas automáticas.
+            - generic [ref=e301]:
+              - generic [ref=e302]: Ver detalles
+              - generic [ref=e303]: →
+      - link "¿Tienes un proyecto en mente? →" [ref=e305] [cursor=pointer]:
+        - /url: "#contact"
+        - text: ¿Tienes un proyecto en mente?
+        - generic [ref=e306]: →
+    - generic [ref=e308]:
+      - generic [ref=e309]:
+        - paragraph [ref=e310]: Proceso
+        - heading "Cómo lo hacemos" [level=2] [ref=e311]
+        - paragraph [ref=e312]: Cuatro fases claras. Sin sorpresas, sin compromisos a ciegas. Empiezas con una auditoría y decides tú si seguir.
+      - generic [ref=e315]:
+        - generic [ref=e316]:
+          - generic [ref=e319]: "01"
+          - generic [ref=e320]:
+            - generic [ref=e321]:
+              - heading "Auditoría gratuita" [level=3] [ref=e326]
+              - paragraph [ref=e327]: "Analizamos lo que tienes: web actual, infraestructura, código y oportunidades. Te entregamos un informe con recomendaciones concretas. Sin coste, sin compromiso."
+            - img "Auditoría técnica" [ref=e329]
+        - generic [ref=e330]:
+          - generic [ref=e333]: "02"
+          - generic [ref=e334]:
+            - generic [ref=e335]:
+              - heading "Propuesta a tu medida" [level=3] [ref=e340]
+              - paragraph [ref=e341]: No vendemos paquetes. Diseñamos una propuesta específica para tu proyecto, con alcance, tiempos y equipo asignado. Tú decides si encaja.
+            - img "Dirección y revisión" [ref=e343]
+        - generic [ref=e344]:
+          - generic [ref=e347]: "03"
+          - generic [ref=e348]:
+            - generic [ref=e349]:
+              - heading "Desarrollo iterativo" [level=3] [ref=e354]
+              - paragraph [ref=e355]: Trabajamos en sprints con entregas parciales. Ves el avance en tiempo real y das feedback continuo. No hay sorpresas en la entrega final.
+            - img "Pruebas de interfaz" [ref=e357]
+        - generic [ref=e358]:
+          - generic [ref=e361]: "04"
+          - generic [ref=e362]:
+            - generic [ref=e363]:
+              - heading "Lanzamiento y mantenimiento" [level=3] [ref=e368]
+              - paragraph [ref=e369]: "Desplegamos cuando todo está perfecto. Luego ofrecemos mantenimiento proactivo: actualizaciones, monitorización y mejoras continuas."
+            - img "Lanzamiento y seguimiento" [ref=e371]
+    - generic [ref=e372]:
+      - img [ref=e374]
+      - generic [ref=e377]:
+        - generic [ref=e378]:
+          - generic [ref=e379]:
+            - paragraph [ref=e381]: Contacto
+            - generic [ref=e383]:
+              - generic [ref=e384]:
+                - generic: Hablemos
+              - generic [ref=e385]:
+                - generic: de
+              - generic [ref=e386]:
+                - generic: tu
+              - generic [ref=e387]:
+                - generic: proyecto
+            - paragraph [ref=e388]: La primera conversación es gratis y sin compromiso. Cuéntanos qué necesitas y te decimos si podemos ayudarte.
+            - link "Escríbenos →" [ref=e390] [cursor=pointer]:
+              - /url: mailto:hola@afn.studio
+              - generic [ref=e392]: Escríbenos →
+          - img "Contacto" [ref=e395]
+        - generic [ref=e397]:
+          - generic [ref=e398]:
+            - paragraph [ref=e399]: Email
+            - link "hola@afn.studio" [ref=e400] [cursor=pointer]:
+              - /url: mailto:hola@afn.studio
+              - generic [ref=e402]: hola@afn.studio
+          - generic [ref=e403]:
+            - paragraph [ref=e404]: Teléfono
+            - link "+34 655 91 73 89" [ref=e405] [cursor=pointer]:
+              - /url: tel:+34655917389
+              - generic [ref=e407]: +34 655 91 73 89
+          - generic [ref=e408]:
+            - paragraph [ref=e409]: Redes
+            - generic [ref=e410]:
+              - generic [ref=e412]: Instagram
+              - generic [ref=e414]: LinkedIn
+              - generic [ref=e416]: GitHub
+  - contentinfo [ref=e417]:
+    - generic [ref=e419]:
+      - heading "AFN diseña y desarrolla experiencias digitales con criterio visual, estructura clara y atención real al detalle." [level=2] [ref=e421]
+      - generic [ref=e423]:
+        - link "Reservar llamada →" [ref=e424] [cursor=pointer]:
+          - /url: "#contact"
+          - generic [ref=e426]:
+            - text: Reservar llamada
+            - generic [ref=e428]: →
+        - link "Ver cómo trabajamos →" [ref=e429] [cursor=pointer]:
+          - /url: "#process"
+          - generic [ref=e431]:
+            - text: Ver cómo trabajamos
+            - generic [ref=e433]: →
+        - link "Escribirnos →" [ref=e434] [cursor=pointer]:
+          - /url: mailto:hola@afn.studio
+          - generic [ref=e436]:
+            - text: Escribirnos
+            - generic [ref=e438]: →
+      - generic [ref=e439]:
+        - button "↑ Volver arriba" [ref=e440]:
+          - generic [ref=e442]: ↑
+          - text: Volver arriba
+        - paragraph [ref=e444]: AFN Studio · Madrid
+  - button "Open Next.js Dev Tools" [ref=e450] [cursor=pointer]:
+    - img [ref=e451]
