@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { motion, useMotionValue, useSpring } from "motion/react";
+import { m, useMotionValue, useSpring } from "motion/react";
 
 export function CustomCursor() {
   const [isHovering, setIsHovering] = useState(false);
@@ -45,7 +45,7 @@ export function CustomCursor() {
 
   return (
     <>
-      <motion.div
+      <m.div
         className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-difference md:block"
         style={{
           x: cursorXSpring,
@@ -54,7 +54,7 @@ export function CustomCursor() {
           translateY: "-50%",
         }}
       >
-        <motion.div
+        <m.div
           className="rounded-full border-2 border-white bg-white"
           animate={{
             width: isHovering ? 56 : 16,
@@ -63,7 +63,7 @@ export function CustomCursor() {
           }}
           transition={{ duration: 0.15, ease: "easeOut" }}
         />
-      </motion.div>
+      </m.div>
 
       <style jsx global>{`
         @media (min-width: 768px) {

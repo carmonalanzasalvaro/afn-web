@@ -264,14 +264,12 @@ export function ProcessSection({ locale }: ProcessSectionProps) {
       data-section="process"
       className="relative bg-[var(--background)] py-32 md:py-40 overflow-hidden"
     >
-      {/* Ambient background glow */}
+      {/* Subtle dot-grid texture — material, not radial glow */}
       <div
-        className="pointer-events-none absolute left-0 top-1/2 -translate-y-1/2 opacity-[0.02]"
+        className="absolute inset-0 opacity-[0.03]"
         style={{
-          width: "600px",
-          height: "90%",
-          background:
-            "radial-gradient(ellipse at center, var(--accent), transparent 70%)",
+          backgroundImage: `radial-gradient(circle at 1px 1px, color-mix(in oklch, var(--accent) 30%, transparent) 1px, transparent 0)`,
+          backgroundSize: "24px 24px",
         }}
       />
 

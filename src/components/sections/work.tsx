@@ -32,7 +32,7 @@ const COPY = {
         category: "Dashboard · Métricas",
         year: "2025",
         description: "Panel de control privado para gestión de rentabilidad, inventario y KPIs en tiempo real. Visualización de datos y alertas automáticas.",
-        image: "/images/screenshots/aerotf-home.png",
+        image: "/images/screenshots/trialworld-tienda.png",
       },
     ],
     cta: "¿Tienes un proyecto en mente?",

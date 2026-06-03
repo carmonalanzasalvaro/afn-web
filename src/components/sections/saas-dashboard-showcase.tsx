@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { motion, useInView } from "motion/react";
+import { m, useInView } from "motion/react";
 import { ContainerScroll } from "@/components/ui/container-scroll-animation";
 import { SaasDashboardShell } from "@/components/ui/saas-dashboard-shell";
 
@@ -48,7 +48,7 @@ export function SaasDashboardShowcase({ locale }: SaasDashboardShowcaseProps) {
 
       <div className="relative mx-auto max-w-(--container-max) px-(--container-padding)">
         {/* Text block */}
-        <motion.div
+        <m.div
           className="mb-10 max-w-2xl"
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
@@ -63,10 +63,10 @@ export function SaasDashboardShowcase({ locale }: SaasDashboardShowcaseProps) {
           <p className="mt-6 max-w-lg text-lg leading-relaxed text-[color-mix(in_oklch,var(--foreground)_60%,transparent)]">
             {t.subtitle}
           </p>
-        </motion.div>
+        </m.div>
 
         {/* Tablet showcase */}
-        <motion.div
+        <m.div
           initial={{ opacity: 0, y: 50 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
@@ -74,7 +74,7 @@ export function SaasDashboardShowcase({ locale }: SaasDashboardShowcaseProps) {
           <ContainerScroll className="h-[600px] md:h-[700px]">
             <SaasDashboardShell />
           </ContainerScroll>
-        </motion.div>
+        </m.div>
       </div>
     </section>
   );

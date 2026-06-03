@@ -1,6 +1,5 @@
 import { Navbar } from "@/components/sections/navbar";
 import { HeroSection } from "@/components/sections/hero";
-import { SaasDashboardShowcase } from "@/components/sections/saas-dashboard-showcase";
 import { CriterioSection } from "@/components/sections/criterio";
 import { CapabilitiesSection } from "@/components/sections/capabilities";
 import { VideoAnimationSection } from "@/components/sections/scroll-video";
@@ -23,7 +22,6 @@ export default async function Page({ params }: PageProps) {
       <Navbar locale={l} />
       <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)]">
         <HeroSection locale={l} />
-        <SaasDashboardShowcase locale={l} />
         <CriterioSection locale={l} />
         <CapabilitiesSection locale={l} />
         <VideoAnimationSection locale={l} />

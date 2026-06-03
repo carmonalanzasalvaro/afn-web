@@ -1,13 +1,19 @@
 "use client";
 
 import { useRef } from "react";
-import { motion, useScroll, useTransform } from "motion/react";
+import { m, useScroll, useTransform } from "motion/react";
 import { cn } from "@/lib/utils";
 
 interface ContainerScrollProps {
   children: React.ReactNode;
   className?: string;
 }
+
+/* ─── Realistic iPad Pro 12.9" frame ─── */
+const IPAD_ALUMINUM = "#b8b8b8";
+const IPAD_ALUMINUM_DARK = "#9a9a9a";
+const IPAD_ALUMINUM_LIGHT = "#d4d4d4";
+const BEZEL_WIDTH = "14px";
 
 export function ContainerScroll({ children, className }: ContainerScrollProps) {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -30,7 +36,7 @@ export function ContainerScroll({ children, className }: ContainerScrollProps) {
       )}
       style={{ perspective: "1200px" }}
     >
-      <motion.div
+      <m.div
         style={{
           scale,
           rotateX,
@@ -39,85 +45,145 @@ export function ContainerScroll({ children, className }: ContainerScrollProps) {
         }}
         className="relative w-full max-w-5xl"
       >
-        {/* Outer ambient glow / floating shadow */}
-        <div className="pointer-events-none absolute -inset-8 rounded-[3rem] bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.18)_0%,transparent_70%)] blur-2xl" />
+        {/* ─── Floating shadow beneath the device ─── */}
+        <div 
+          className="pointer-events-none absolute -bottom-4 left-[5%] right-[5%] h-12 rounded-[50%]"
+          style={{
+            background: "radial-gradient(ellipse at center, rgba(0,0,0,0.25) 0%, transparent 70%)",
+            filter: "blur(20px)",
+          }}
+        />
 
-        {/* Tablet outer shell */}
+        {/* ─── Device outer shell (aluminum body) ─── */}
         <div className="relative mx-auto w-full max-w-[900px]">
-          {/* Device frame with metallic bezel effect */}
+          {/* Power button (top-right edge) */}
+          <div 
+            className="absolute -top-[2px] right-[12%] z-10 h-[3px] w-8 rounded-full"
+            style={{ background: IPAD_ALUMINUM_DARK }}
+          />
+          
+          {/* Volume buttons (left edge) */}
+          <div 
+            className="absolute top-[18%] -left-[2px] z-10 h-10 w-[3px] rounded-full"
+            style={{ background: IPAD_ALUMINUM_DARK }}
+          />
+          <div 
+            className="absolute top-[28%] -left-[2px] z-10 h-10 w-[3px] rounded-full"
+            style={{ background: IPAD_ALUMINUM_DARK }}
+          />
+
+          {/* Main aluminum frame */}
           <div
-            className="relative rounded-[2rem] border-[5px] p-[10px]"
+            className="relative overflow-hidden"
             style={{
-              borderColor: "color-mix(in oklch, var(--foreground) 12%, var(--background))",
-              background: "linear-gradient(145deg, color-mix(in oklch, var(--foreground) 8%, var(--background)), color-mix(in oklch, var(--foreground) 3%, var(--background)))",
+              borderRadius: "2.25rem",
+              padding: BEZEL_WIDTH,
+              background: `linear-gradient(145deg, ${IPAD_ALUMINUM_LIGHT}, ${IPAD_ALUMINUM}, ${IPAD_ALUMINUM_DARK})`,
               boxShadow: `
-                0 48px 96px -24px rgba(0,0,0,0.35),
-                0 24px 48px -16px rgba(0,0,0,0.25),
-                0 8px 16px -8px rgba(0,0,0,0.2),
-                inset 0 1px 0 rgba(255,255,255,0.06)
+                inset 0 1px 2px rgba(255,255,255,0.5),
+                inset 0 -1px 2px rgba(0,0,0,0.1),
+                0 32px 64px -16px rgba(0,0,0,0.4),
+                0 16px 32px -8px rgba(0,0,0,0.3)
               `,
             }}
           >
-            {/* Inner bezel rim */}
-            <div
-              className="relative overflow-hidden rounded-[calc(2rem-8px)]"
+            {/* Subtle edge chamfer highlight */}
+            <div 
+              className="pointer-events-none absolute inset-0 rounded-[2.25rem]"
               style={{
-                background: "var(--background)",
-                boxShadow: "inset 0 2px 8px rgba(0,0,0,0.12), inset 0 0 0 1px rgba(0,0,0,0.08)",
+                border: "1px solid rgba(255,255,255,0.3)",
+                borderBottomColor: "rgba(0,0,0,0.1)",
+              }}
+            />
+
+            {/* ─── Black bezel ─── */}
+            <div
+              className="relative overflow-hidden"
+              style={{
+                borderRadius: "1.75rem",
+                background: "#0a0a0a",
+                padding: "2px",
+                boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.05)",
               }}
             >
-              {/* Landscape camera dot - centered, subtle */}
-              <div className="absolute top-3 left-1/2 z-20 -translate-x-1/2">
+              {/* Front camera (landscape, centered) */}
+              <div className="absolute top-2 left-1/2 z-30 -translate-x-1/2">
                 <div
-                  className="h-[5px] w-[5px] rounded-full"
+                  className="flex items-center justify-center rounded-full"
                   style={{
-                    background: "color-mix(in oklch, var(--foreground) 25%, var(--border))",
-                    boxShadow: "inset 0 1px 1px rgba(0,0,0,0.3), 0 0 0 1px rgba(0,0,0,0.06)",
+                    width: "10px",
+                    height: "10px",
+                    background: "#1a1a1a",
+                    boxShadow: "inset 0 1px 2px rgba(0,0,0,0.8), 0 0 0 1px rgba(255,255,255,0.08)",
                   }}
-                />
+                >
+                  {/* Lens */}
+                  <div 
+                    className="rounded-full"
+                    style={{
+                      width: "4px",
+                      height: "4px",
+                      background: "radial-gradient(circle at 30% 30%, #2a2a4a, #0a0a1a)",
+                    }}
+                  />
+                </div>
               </div>
 
-              {/* Screen content area */}
-              <div className="aspect-[4/3] w-full">
+              {/* Screen content */}
+              <div 
+                className="relative aspect-[4/3] w-full overflow-hidden"
+                style={{ borderRadius: "1.6rem" }}
+              >
                 {children}
               </div>
             </div>
           </div>
 
-          {/* Primary glass reflection - diagonal sweep */}
+          {/* ─── Screen reflections ─── */}
+          {/* Primary diagonal glass reflection */}
           <div
-            className="pointer-events-none absolute inset-0 rounded-[2rem]"
+            className="pointer-events-none absolute inset-0 rounded-[2.25rem]"
             style={{
-              background: "linear-gradient(135deg, rgba(255,255,255,0.09) 0%, rgba(255,255,255,0.03) 25%, transparent 45%, transparent 60%, rgba(255,255,255,0.02) 80%, rgba(255,255,255,0.06) 100%)",
+              background: `
+                linear-gradient(
+                  135deg,
+                  rgba(255,255,255,0.12) 0%,
+                  rgba(255,255,255,0.04) 20%,
+                  transparent 40%,
+                  transparent 55%,
+                  rgba(255,255,255,0.03) 75%,
+                  rgba(255,255,255,0.08) 100%
+                )
+              `,
             }}
           />
 
-          {/* Edge highlight - top rim light */}
+          {/* Top edge rim light */}
           <div
-            className="pointer-events-none absolute inset-x-[6px] top-[6px] h-[1px] rounded-full"
+            className="pointer-events-none absolute inset-x-[14px] top-[14px] h-[1px]"
             style={{
-              background: "linear-gradient(90deg, transparent 5%, rgba(255,255,255,0.12) 20%, rgba(255,255,255,0.18) 50%, rgba(255,255,255,0.12) 80%, transparent 95%)",
+              background: "linear-gradient(90deg, transparent 5%, rgba(255,255,255,0.25) 20%, rgba(255,255,255,0.35) 50%, rgba(255,255,255,0.25) 80%, transparent 95%)",
             }}
           />
 
-          {/* Secondary reflection - subtle bottom-right sheen */}
+          {/* Bottom-right sheen */}
           <div
-            className="pointer-events-none absolute inset-0 rounded-[2rem]"
+            className="pointer-events-none absolute inset-0 rounded-[2.25rem]"
             style={{
-              background: "radial-gradient(ellipse 80% 40% at 75% 100%, rgba(255,255,255,0.04) 0%, transparent 60%)",
+              background: "radial-gradient(ellipse 70% 35% at 80% 95%, rgba(255,255,255,0.06) 0%, transparent 60%)",
             }}
           />
 
-          {/* Ambient occlusion at bottom edge */}
+          {/* Ambient occlusion at bottom */}
           <div
-            className="pointer-events-none absolute -bottom-2 left-[10%] right-[10%] h-8 rounded-[50%]"
+            className="pointer-events-none absolute -bottom-3 left-[8%] right-[8%] h-6 rounded-[50%]"
             style={{
-              background: "radial-gradient(ellipse at center, rgba(0,0,0,0.15) 0%, transparent 70%)",
-              filter: "blur(12px)",
+              background: "radial-gradient(ellipse at center, rgba(0,0,0,0.2) 0%, transparent 70%)",
+              filter: "blur(10px)",
             }}
           />
         </div>
-      </motion.div>
+      </m.div>
     </div>
   );
 }
