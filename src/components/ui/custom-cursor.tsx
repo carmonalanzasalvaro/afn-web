@@ -10,7 +10,7 @@ export function CustomCursor() {
   const cursorX = useMotionValue(-100);
   const cursorY = useMotionValue(-100);
 
-  const springConfig = { damping: 20, stiffness: 300 };
+  const springConfig = { damping: 25, stiffness: 400 };
   const cursorXSpring = useSpring(cursorX, springConfig);
   const cursorYSpring = useSpring(cursorY, springConfig);
 
@@ -35,43 +35,61 @@ export function CustomCursor() {
     document.addEventListener("mouseenter", handleMouseEnter);
     document.addEventListener("mouseleave", handleMouseLeave);
 
+    // Hide default cursor globally on desktop
+    const style = document.createElement("style");
+    style.textContent = `
+      @media (min-width: 768px) {
+        * { cursor: none !important; }
+      }
+    `;
+    document.head.appendChild(style);
+
     return () => {
       window.removeEventListener("mousemove", moveCursor);
       window.removeEventListener("mouseover", handleElementHover);
       document.removeEventListener("mouseenter", handleMouseEnter);
       document.removeEventListener("mouseleave", handleMouseLeave);
+      document.head.removeChild(style);
     };
   }, [cursorX, cursorY, isVisible]);
 
   return (
-    <>
+    <m.div
+      className="pointer-events-none fixed left-0 top-0 z-[9999] hidden md:block"
+      style={{
+        x: cursorXSpring,
+        y: cursorYSpring,
+        translateX: "-50%",
+        translateY: "-50%",
+      }}
+    >
+      {/* Outer ring */}
       <m.div
-        className="pointer-events-none fixed left-0 top-0 z-[9999] hidden mix-blend-difference md:block"
+        className="flex items-center justify-center rounded-full"
         style={{
-          x: cursorXSpring,
-          y: cursorYSpring,
-          translateX: "-50%",
-          translateY: "-50%",
+          border: "2px solid var(--accent)",
+          backgroundColor: "transparent",
         }}
+        animate={{
+          width: isHovering ? 48 : 24,
+          height: isHovering ? 48 : 24,
+          opacity: isVisible ? 1 : 0,
+        }}
+        transition={{ duration: 0.2, ease: "easeOut" }}
       >
+        {/* Inner dot */}
         <m.div
-          className="rounded-full border-2 border-white bg-white"
-          animate={{
-            width: isHovering ? 56 : 16,
-            height: isHovering ? 56 : 16,
-            opacity: isVisible ? 1 : 0,
+          className="rounded-full"
+          style={{
+            backgroundColor: "var(--accent)",
           }}
-          transition={{ duration: 0.15, ease: "easeOut" }}
+          animate={{
+            width: isHovering ? 6 : 4,
+            height: isHovering ? 6 : 4,
+          }}
+          transition={{ duration: 0.2 }}
         />
       </m.div>
-
-      <style jsx global>{`
-        @media (min-width: 768px) {
-          * {
-            cursor: none !important;
-          }
-        }
-      `}</style>
-    </>
+    </m.div>
   );
 }
