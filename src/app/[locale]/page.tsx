@@ -2,6 +2,7 @@ import { Navbar } from "@/components/sections/navbar";
 import { HeroSection } from "@/components/sections/hero";
 import { CriterioSection } from "@/components/sections/criterio";
 import { CapabilitiesSection } from "@/components/sections/capabilities";
+import { SaasDashboardShowcase } from "@/components/sections/saas-dashboard-showcase";
 import { VideoAnimationSection } from "@/components/sections/scroll-video";
 import { WorkSection } from "@/components/sections/work";
 import { ProcessSection } from "@/components/sections/process";
@@ -24,6 +25,7 @@ export default async function Page({ params }: PageProps) {
         <HeroSection locale={l} />
         <CriterioSection locale={l} />
         <CapabilitiesSection locale={l} />
+        <SaasDashboardShowcase locale={l} />
         <VideoAnimationSection locale={l} />
         <WorkSection locale={l} />
         <ProcessSection locale={l} />
