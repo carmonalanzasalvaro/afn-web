@@ -62,15 +62,15 @@ const COPY = {
   },
 };
 
-function AssetReviewImage({ locale }: { locale: "es" | "en" }) {
+function PanelImage({ src, alt }: { src: string; alt: string }) {
   return (
     <div className="mt-6 overflow-hidden border border-[var(--border)] bg-[var(--secondary)]"
       style={{ borderRadius: "2px" }}
     >
       <div className="relative aspect-[16/9] w-full">
         <Image
-          src="/generated/landing-assets/afn-services-asset-review-v1.webp"
-          alt={locale === "es" ? "Revisión de assets" : "Asset review"}
+          src={src}
+          alt={alt}
           fill
           className="object-cover"
           sizes="(max-width: 768px) 100vw, 600px"
@@ -79,6 +79,13 @@ function AssetReviewImage({ locale }: { locale: "es" | "en" }) {
     </div>
   );
 }
+
+const PANEL_IMAGES = [
+  { src: "/generated/landing-assets/afn-capabilities-audit-v1.webp", alt: "Auditoría técnica" },
+  { src: "/generated/landing-assets/afn-capabilities-preview-v1.webp", alt: "Preview y dirección" },
+  { src: "/generated/landing-assets/afn-services-asset-review-v2.webp", alt: "Revisión de assets" },
+  { src: "/generated/landing-assets/afn-capabilities-rebuild-v1.webp", alt: "Reconstrucción" },
+];
 
 function ProductionPanel({
   panel,
@@ -98,7 +105,7 @@ function ProductionPanel({
   const [isHovered, setIsHovered] = useState(false);
   const reducedMotion = useReducedMotion() ?? false;
 
-  const showImage = index === 2; // Iteration panel gets the asset review image
+  const panelImage = PANEL_IMAGES[index];
 
   return (
     <m.div
@@ -147,8 +154,8 @@ function ProductionPanel({
           {panel.desc}
         </p>
 
-        {/* Asset review placeholder in the Iteration panel */}
-        {showImage && <AssetReviewImage locale={locale} />}
+        {/* Panel image */}
+        <PanelImage src={panelImage.src} alt={panelImage.alt} />
 
         {/* Arrow icon */}
         <div className="mt-6 flex items-center gap-2">

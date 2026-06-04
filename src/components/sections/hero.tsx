@@ -128,7 +128,7 @@ export function HeroSection({ locale }: HeroSectionProps) {
             >
               <div className="relative aspect-[21/9] w-full">
                 <Image
-                  src="/generated/landing-assets/afn-hero-strip-v1.webp"
+                  src="/generated/landing-assets/afn-hero-strip-v2.webp"
                   alt="AFN studio workspace"
                   fill
                   className="object-cover"

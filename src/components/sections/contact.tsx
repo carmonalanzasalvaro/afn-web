@@ -154,7 +154,7 @@ export function ContactSection({ locale }: ContactSectionProps) {
               className="relative aspect-[3/2] w-full overflow-hidden border border-[var(--border)] bg-[var(--muted)] lg:absolute lg:right-[calc(-1*var(--container-padding))] lg:top-8 lg:w-[calc(100%+var(--container-padding)*2)]"
             >
               <Image
-                src="/generated/landing-assets/afn-contact-briefing-v1.webp"
+                src="/generated/landing-assets/afn-contact-briefing-v2.webp"
                 alt={locale === "es" ? "Contacto" : "Contact"}
                 fill
                 className="object-cover"

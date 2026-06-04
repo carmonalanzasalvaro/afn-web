@@ -226,7 +226,7 @@ function AreaChart({
         {/* X labels */}
         {labels.map((l, i) => (
           <text
-            key={l}
+            key={`chart-label-${i}`}
             x={toX(i)}
             y={h - 4}
             textAnchor="middle"
@@ -327,7 +327,7 @@ function BarChart({
         {/* Labels */}
         {labels.map((l, i) => (
           <text
-            key={l}
+            key={`bar-label-${i}`}
             x={pad.left + i * (barW + gap) + gap / 2 + barW / 2}
             y={h - 4}
             textAnchor="middle"

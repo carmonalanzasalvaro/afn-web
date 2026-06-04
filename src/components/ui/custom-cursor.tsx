@@ -1,23 +1,32 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { m, useMotionValue, useSpring } from "motion/react";
+import { useEffect, useState, useRef } from "react";
 
 export function CustomCursor() {
   const [isHovering, setIsHovering] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
-
-  const cursorX = useMotionValue(-100);
-  const cursorY = useMotionValue(-100);
-
-  const springConfig = { damping: 25, stiffness: 400 };
-  const cursorXSpring = useSpring(cursorX, springConfig);
-  const cursorYSpring = useSpring(cursorY, springConfig);
+  const cursorRef = useRef<HTMLDivElement>(null);
+  const posRef = useRef({ x: -100, y: -100 });
+  const targetRef = useRef({ x: -100, y: -100 });
+  const rafRef = useRef<number>(0);
 
   useEffect(() => {
+    const lerp = (start: number, end: number, factor: number) => start + (end - start) * factor;
+
+    const animate = () => {
+      posRef.current.x = lerp(posRef.current.x, targetRef.current.x, 0.15);
+      posRef.current.y = lerp(posRef.current.y, targetRef.current.y, 0.15);
+      
+      if (cursorRef.current) {
+        cursorRef.current.style.transform = `translate3d(${posRef.current.x}px, ${posRef.current.y}px, 0)`;
+      }
+      
+      rafRef.current = requestAnimationFrame(animate);
+    };
+
     const moveCursor = (e: MouseEvent) => {
-      cursorX.set(e.clientX);
-      cursorY.set(e.clientY);
+      targetRef.current.x = e.clientX - (isHovering ? 24 : 12);
+      targetRef.current.y = e.clientY - (isHovering ? 24 : 12);
       if (!isVisible) setIsVisible(true);
     };
 
@@ -44,52 +53,48 @@ export function CustomCursor() {
     `;
     document.head.appendChild(style);
 
+    rafRef.current = requestAnimationFrame(animate);
+
     return () => {
       window.removeEventListener("mousemove", moveCursor);
       window.removeEventListener("mouseover", handleElementHover);
       document.removeEventListener("mouseenter", handleMouseEnter);
       document.removeEventListener("mouseleave", handleMouseLeave);
       document.head.removeChild(style);
+      cancelAnimationFrame(rafRef.current);
     };
-  }, [cursorX, cursorY, isVisible]);
+  }, [isHovering, isVisible]);
 
   return (
-    <m.div
+    <div
+      ref={cursorRef}
       className="pointer-events-none fixed left-0 top-0 z-[9999] hidden md:block"
       style={{
-        x: cursorXSpring,
-        y: cursorYSpring,
-        translateX: "-50%",
-        translateY: "-50%",
+        willChange: "transform",
+        opacity: isVisible ? 1 : 0,
+        transition: "opacity 0.2s ease-out",
       }}
     >
       {/* Outer ring */}
-      <m.div
-        className="flex items-center justify-center rounded-full"
+      <div
+        className="flex items-center justify-center rounded-full transition-all duration-200 ease-out"
         style={{
+          width: isHovering ? 48 : 24,
+          height: isHovering ? 48 : 24,
           border: "2px solid var(--accent)",
           backgroundColor: "transparent",
         }}
-        animate={{
-          width: isHovering ? 48 : 24,
-          height: isHovering ? 48 : 24,
-          opacity: isVisible ? 1 : 0,
-        }}
-        transition={{ duration: 0.2, ease: "easeOut" }}
       >
         {/* Inner dot */}
-        <m.div
-          className="rounded-full"
+        <div
+          className="rounded-full transition-all duration-200"
           style={{
-            backgroundColor: "var(--accent)",
-          }}
-          animate={{
             width: isHovering ? 6 : 4,
             height: isHovering ? 6 : 4,
+            backgroundColor: "var(--accent)",
           }}
-          transition={{ duration: 0.2 }}
         />
-      </m.div>
-    </m.div>
+      </div>
+    </div>
   );
 }

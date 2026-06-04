@@ -22,10 +22,10 @@ const COPY: Record<string, { label: string; title: string; subtitle: string; ste
     title: "Cómo lo hacemos",
     subtitle: "Cuatro fases claras. Sin sorpresas, sin compromisos a ciegas. Empiezas con una auditoría y decides tú si seguir.",
     steps: [
-      { num: "01", title: "Auditoría gratuita", desc: "Analizamos lo que tienes: web actual, infraestructura, código y oportunidades. Te entregamos un informe con recomendaciones concretas. Sin coste, sin compromiso.", image: "/generated/landing-assets/afn-process-audit-v1.webp", imageAlt: "Auditoría técnica" },
-      { num: "02", title: "Propuesta a tu medida", desc: "No vendemos paquetes. Diseñamos una propuesta específica para tu proyecto, con alcance, tiempos y equipo asignado. Tú decides si encaja.", image: "/generated/landing-assets/afn-process-direction-v1.webp", imageAlt: "Dirección y revisión" },
-      { num: "03", title: "Desarrollo iterativo", desc: "Trabajamos en sprints con entregas parciales. Ves el avance en tiempo real y das feedback continuo. No hay sorpresas en la entrega final.", image: "/generated/landing-assets/afn-process-testing-v1.webp", imageAlt: "Pruebas de interfaz" },
-      { num: "04", title: "Lanzamiento y mantenimiento", desc: "Desplegamos cuando todo está perfecto. Luego ofrecemos mantenimiento proactivo: actualizaciones, monitorización y mejoras continuas.", image: "/generated/landing-assets/afn-process-launch-v1.webp", imageAlt: "Lanzamiento y seguimiento" },
+      { num: "01", title: "Auditoría gratuita", desc: "Analizamos lo que tienes: web actual, infraestructura, código y oportunidades. Te entregamos un informe con recomendaciones concretas. Sin coste, sin compromiso.", image: "/generated/landing-assets/afn-process-audit-v2.webp", imageAlt: "Auditoría técnica" },
+      { num: "02", title: "Propuesta a tu medida", desc: "No vendemos paquetes. Diseñamos una propuesta específica para tu proyecto, con alcance, tiempos y equipo asignado. Tú decides si encaja.", image: "/generated/landing-assets/afn-process-direction-v2.webp", imageAlt: "Dirección y revisión" },
+      { num: "03", title: "Desarrollo iterativo", desc: "Trabajamos en sprints con entregas parciales. Ves el avance en tiempo real y das feedback continuo. No hay sorpresas en la entrega final.", image: "/generated/landing-assets/afn-process-testing-v2.webp", imageAlt: "Pruebas de interfaz" },
+      { num: "04", title: "Lanzamiento y mantenimiento", desc: "Desplegamos cuando todo está perfecto. Luego ofrecemos mantenimiento proactivo: actualizaciones, monitorización y mejoras continuas.", image: "/generated/landing-assets/afn-process-launch-v2.webp", imageAlt: "Lanzamiento y seguimiento" },
     ],
   },
   en: {
@@ -33,10 +33,10 @@ const COPY: Record<string, { label: string; title: string; subtitle: string; ste
     title: "How we do it",
     subtitle: "Four clear phases. No surprises, no blind commitments. You start with an audit and decide whether to continue.",
     steps: [
-      { num: "01", title: "Free audit", desc: "We analyze what you have: current website, infrastructure, code and opportunities. We deliver a report with concrete recommendations. No cost, no commitment.", image: "/generated/landing-assets/afn-process-audit-v1.webp", imageAlt: "Technical audit" },
-      { num: "02", title: "Tailored proposal", desc: "We don't sell packages. We design a specific proposal for your project, with scope, timelines and assigned team. You decide if it fits.", image: "/generated/landing-assets/afn-process-direction-v1.webp", imageAlt: "Direction and review" },
-      { num: "03", title: "Iterative development", desc: "We work in sprints with partial deliveries. You see progress in real time and give continuous feedback. There are no surprises in the final delivery.", image: "/generated/landing-assets/afn-process-testing-v1.webp", imageAlt: "Interface testing" },
-      { num: "04", title: "Launch and maintenance", desc: "We deploy when everything is perfect. Then we offer proactive maintenance: updates, monitoring and continuous improvements.", image: "/generated/landing-assets/afn-process-launch-v1.webp", imageAlt: "Launch and follow-up" },
+      { num: "01", title: "Free audit", desc: "We analyze what you have: current website, infrastructure, code and opportunities. We deliver a report with concrete recommendations. No cost, no commitment.", image: "/generated/landing-assets/afn-process-audit-v2.webp", imageAlt: "Technical audit" },
+      { num: "02", title: "Tailored proposal", desc: "We don't sell packages. We design a specific proposal for your project, with scope, timelines and assigned team. You decide if it fits.", image: "/generated/landing-assets/afn-process-direction-v2.webp", imageAlt: "Direction and review" },
+      { num: "03", title: "Iterative development", desc: "We work in sprints with partial deliveries. You see progress in real time and give continuous feedback. There are no surprises in the final delivery.", image: "/generated/landing-assets/afn-process-testing-v2.webp", imageAlt: "Interface testing" },
+      { num: "04", title: "Launch and maintenance", desc: "We deploy when everything is perfect. Then we offer proactive maintenance: updates, monitoring and continuous improvements.", image: "/generated/landing-assets/afn-process-launch-v2.webp", imageAlt: "Launch and follow-up" },
     ],
   },
 };
